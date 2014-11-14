@@ -21,9 +21,10 @@ Doxygen documentation format
 ============================
 ``
 
-  `//declare a decoder
-  ISVCDecoder *pSvcDecoder;
-  //input: encoded bitstream start position; should include start code prefix
+  '//declare a decoder'
+  'ISVCDecoder *pSvcDecoder;'
+dddd
+  '//input: encoded bitstream start position; should include start code prefix
   unsigned char *pBuf =...;
   //input: encoded bitsteam length; should include the size of start code prefix
   int iSize =...;
