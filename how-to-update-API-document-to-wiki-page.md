@@ -45,11 +45,12 @@ doxygen
   based on you OS.
 python
 -------
-  Python script of this tool is used to transform the intermediate xml files into wiki format page.
-  Please go to python official website [Python](https://www.python.org/) and choose correct package 
-bases on your OS.
-  The default version of this tools is python 2.7.
-	
+  Python script of this tool is used to transform the intermediate xml files into wiki format page.Please go to python official website [Python](https://www.python.org/) and choose correct package bases on your OS.The default version of this tools is python 2.7.
+
+  In addition, lxml library is needed to parse xml files.You and run below command line to install lxml library.
+    - for Mac OS or Windows： easy_install lxml
+ And you can ref to [lxml installation](http://lxml.de/installation.html#macos-x)
+``	
     - `Example code for encoder usage <wiki/UsageExampleForEncoder>`_
     - `Example code for decoder usage <wiki/UsageExampleForDecoder>`_
 
@@ -57,4 +58,3 @@ bases on your OS.
 
 
 [Cisco openh264 API](https://github.com/cisco/openh264/tree/master/codec/api/svc)
-
