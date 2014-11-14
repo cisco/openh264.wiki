@@ -9,7 +9,31 @@ This page is about the example of encoder usage
 Brief
 ======	
 
+Step 1: use
+::
 
+ ddd
+ 
+Step 2: use
+::
+
+ ddd
+ 
+Step 3: use
+::
+
+ ddd
+ 
+Step 4: use
+::
+
+ ddd
+ 
+Step 5: use
+::
+
+ ddd
+ 
 	
 How to update
 ==============
