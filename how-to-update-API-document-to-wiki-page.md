@@ -24,15 +24,6 @@
 
 ## this h2
   .....
-
-`ddd`
-
-`dd
-ee`
-
-dddd
-----
-
 Tool Requirement
 ========================
   In order to transform API comments into wiki page,tow tools are needed: 
@@ -47,16 +38,11 @@ python
 -------
   Python script of this tool is used to transform the intermediate xml files into wiki format page.Please go to python official website [Python](https://www.python.org/) and choose correct package bases on your OS.The default version of this tools is python 2.7.
 
-  In addition, lxml library is needed to parse xml files.You and run below command line to install lxml library.
+  In addition, lxml library is needed to parse xml files.You can run below command line to install lxml library.
 
     - For Mac OS or Windows： easy_install lxml
 
- And you can ref to [lxml installation](http://lxml.de/installation.html#macos-x)
-
-	
-    - `Example code for encoder usage <wiki/UsageExampleForEncoder>`_
-    - `Example code for decoder usage <wiki/UsageExampleForDecoder>`_
-
+ And you can refer to [lxml installation](http://lxml.de/installation.html#macos-x)
 
 
 
