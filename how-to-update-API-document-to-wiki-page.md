@@ -7,7 +7,6 @@
 2. 444
 
 
-***
 
 
    - doxygen
@@ -20,10 +19,9 @@
 	
 Doxygen documentation format
 ============================
+``
 
-::
-
-  //declare a decoder
+  `//declare a decoder
   ISVCDecoder *pSvcDecoder;
   //input: encoded bitstream start position; should include start code prefix
   unsigned char *pBuf =...;
@@ -33,7 +31,7 @@ Doxygen documentation format
   unsigned char *pData[3] =...;
   //in-out: declare the output buffer info
   SBufferInfo sDstBufInfo;
-  memset(&sDstBufInfo, 0, sizeof(SBufferInfo));
+  memset(&sDstBufInfo, 0, sizeof(SBufferInfo));`
 
 Step 2:create a decoder
 
