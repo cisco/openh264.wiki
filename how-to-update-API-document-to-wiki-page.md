@@ -1,47 +1,42 @@
+This page is about the example of encoder usage
+
 .. contents:: 
     :local: 
     :depth: 2
 
-
-1. yy
-2. 444
-
-
+	
+Brief
+======	
 
 
-   - doxygen
-	ddd
-    - `ISVCDecoder <wiki/ISVCDecoder>`_
-    - `Example code for encoder usage <wiki/UsageExampleForEncoder>`_
-    - `Example code for decoder usage <wiki/UsageExampleForDecoder>`_
-  
+	
+How to update
+==============
+
+
 
 	
 Doxygen documentation format
 ============================
-``
 
-  '//declare a decoder'
-  'ISVCDecoder *pSvcDecoder;'
-dddd
-  '//input: encoded bitstream start position; should include start code prefix
-  unsigned char *pBuf =...;
-  //input: encoded bitsteam length; should include the size of start code prefix
-  int iSize =...;
-  //output: [0~2] for Y,U,V buffer
-  unsigned char *pData[3] =...;
-  //in-out: declare the output buffer info
-  SBufferInfo sDstBufInfo;
-  memset(&sDstBufInfo, 0, sizeof(SBufferInfo));`
-
-Step 2:create a decoder
-
-::
-
-
-dddddd
-
+   - ///> : for single line comment.
+   - /** my comments */ : for multi-line comments.
+   - @page: new page in html page, current tool.
+      can add more than one page under single wiki page.	  
+   - @brief: brief inroduction for class,structure , function or pages etc.
+   - @param: function parameters description.
+   - @return: return value description.
+   - @code ... @endcode: for example code.
+ 
+  For more doxgen documentation format, please refer to []()
+  
+  For doxygen configration,please refer to []()
+ 
 	
+How to change the page layout
+=============================
+
+
 Tool Requirement
 ========================
   In order to transform API comments into wiki page,tow tools are needed,doxygen and phython.
@@ -59,3 +54,8 @@ python
     - For Mac OS or Windows： easy_install lxml
 
  And you can refer to [lxml installation](http://lxml.de/installation.html)
+ 
+ 
+  
+
+
