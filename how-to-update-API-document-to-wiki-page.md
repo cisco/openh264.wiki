@@ -22,15 +22,12 @@
 # this page
 .....
 
-## this h2
-  .....
+	
 Tool Requirement
 ========================
-  In order to transform API comments into wiki page,tow tools are needed:
-
+  In order to transform API comments into wiki page,tow tools are needed: 
     - doxygen
-    - python
-
+    - phython
 doxygen
 -------
   doxygen is used to generate intermediate xml files which used in python script in next step.
@@ -44,8 +41,4 @@ python
 
     - For Mac OS or Windows： easy_install lxml
 
- And you can refer to [lxml installation](http://lxml.de/installation.html#macos-x)
-
-
-
-[Cisco openh264 API](https://github.com/cisco/openh264/tree/master/codec/api/svc)
+ And you can refer to [lxml installation](http://lxml.de/installation.html)
