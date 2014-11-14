@@ -41,14 +41,19 @@ Tool Requirement
 doxygen
 -------
   doxygen is used to generate intermediate xml files which used in python script in next step.
-  doxygen [doxygen](http://www.stack.nl/~dimitri/doxygen/)
-
-
+  Please go to doxugen official website [doxygen](http://www.stack.nl/~dimitri/doxygen/) , and choose correct package
+  based on you OS.
 python
 ------
-      
+    Python script of this tool is used to transform the intermediate xml files into wiki format page.
+    Please go to python official website [Python](https://www.python.org/) and choose correct package 
+    bases on your OS.
+    The default version of this tools is python 2.7.
+	
     - `Example code for encoder usage <wiki/UsageExampleForEncoder>`_
     - `Example code for decoder usage <wiki/UsageExampleForDecoder>`_
+
+
 
 
 [Cisco openh264 API](https://github.com/cisco/openh264/tree/master/codec/api/svc)
