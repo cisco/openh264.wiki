@@ -49,8 +49,10 @@ python
 
   In addition, lxml library is needed to parse xml files.You and run below command line to install lxml library.
     - for Mac OS or Windows： easy_install lxml
+
  And you can ref to [lxml installation](http://lxml.de/installation.html#macos-x)
-``	
+
+	
     - `Example code for encoder usage <wiki/UsageExampleForEncoder>`_
     - `Example code for decoder usage <wiki/UsageExampleForDecoder>`_
 
