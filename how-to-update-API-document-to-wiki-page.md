@@ -48,7 +48,8 @@ python
   Python script of this tool is used to transform the intermediate xml files into wiki format page.Please go to python official website [Python](https://www.python.org/) and choose correct package bases on your OS.The default version of this tools is python 2.7.
 
   In addition, lxml library is needed to parse xml files.You and run below command line to install lxml library.
-    - for Mac OS or Windows： easy_install lxml
+
+    - For Mac OS or Windows： easy_install lxml
 
  And you can ref to [lxml installation](http://lxml.de/installation.html#macos-x)
 
