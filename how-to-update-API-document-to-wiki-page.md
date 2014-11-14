@@ -26,9 +26,11 @@
   .....
 Tool Requirement
 ========================
-  In order to transform API comments into wiki page,tow tools are needed: 
+  In order to transform API comments into wiki page,tow tools are needed:
+
     - doxygen
     - python
+
 doxygen
 -------
   doxygen is used to generate intermediate xml files which used in python script in next step.
