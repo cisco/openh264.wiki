@@ -9,39 +9,43 @@ This page is about the example of encoder usage
 Brief
 ======	
 
+
+How to update
+==============
+
+2.How to update
+===============
+
 Step 1: use
 
 ::
 
- ddd
+  ddd
  
 Step 2: use
 
 ::
 
- ddd
+  ddd
  
 Step 3: use
+
 ::
 
- ddd
+  ddd
  
 Step 4: use
 
 ::
 
- ddd
+  ddd
  
 Step 5: use
 
 ::
 
- ddd
+  ddd
  
-	
-How to update
-==============
-
 
 
 	
