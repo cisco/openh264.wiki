@@ -17,10 +17,30 @@
     - `Example code for decoder usage <wiki/UsageExampleForDecoder>`_
   
 
+	
+Doxygen documentation format
+============================
+
+::
+
+  //declare a decoder
+  ISVCDecoder *pSvcDecoder;
+  //input: encoded bitstream start position; should include start code prefix
+  unsigned char *pBuf =...;
+  //input: encoded bitsteam length; should include the size of start code prefix
+  int iSize =...;
+  //output: [0~2] for Y,U,V buffer
+  unsigned char *pData[3] =...;
+  //in-out: declare the output buffer info
+  SBufferInfo sDstBufInfo;
+  memset(&sDstBufInfo, 0, sizeof(SBufferInfo));
+
+Step 2:create a decoder
+
+::
 
 
-# this page
-.....
+dddddd
 
 	
 Tool Requirement
