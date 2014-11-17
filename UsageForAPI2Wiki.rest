@@ -34,6 +34,7 @@ Step 1: Update API comments
     * @param  pParam basic encoder parameter
     * @return CM_RETURN: 0 - success; otherwise - failed;
     */
+    virtual int EXTAPI Initialize (const SEncParamBase* pParam) = 0;
 
 - For more detail,please refer to section 3.
 
