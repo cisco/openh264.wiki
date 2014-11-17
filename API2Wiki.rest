@@ -84,7 +84,7 @@ Step 4: Push the wiki files to wiki repository
 3.Doxygen documentation format
 ==============================
 
-   - ///> : for single line comment.
+   - ///< : for single line comment.
    - /** my comments */ : for multi-line comments.
    - @page:   new page in html page. Currently, tool can add more than one pages under single wiki page.	  
    - @brief:  brief introduction for class,structure,function or pages etc.
