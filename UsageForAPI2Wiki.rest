@@ -23,9 +23,9 @@
 2.How to update
 ===============
 
-Step 1: Update comments using Doxygen documentation format
+Step 1: Update API comments
 ----------------------------------------------------------
-- In order to generate Doxygen style document for comments in the code,you need to follow the Doxygen format.
+- In order to generate Doxygen style document for comments in code,you need to follow the Doxygen format.
 - For example:
   ::
 
