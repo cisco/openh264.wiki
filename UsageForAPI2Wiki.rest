@@ -130,39 +130,46 @@ Step 4: Push the wiki files to wiki repository
 
 4.1 Add/change page
 --------------------
-  For those pages with comment format "@page" in API files, you can add those pages
-in any position with below command in .rest configure files.
+- For those pages with comment format "@page" in API files, you can add those pages in any position with below command in .rest configure files.
+- For example, add one page in home page, and add below info in configuration file Home.rest:
+  ::
+ 
+    your description for this page
+    <DoxyGen2RST page=PageName>
 
-    - "your description for this page"
-	- <DoxyGen2RST page=PageName>
-
-  For example,you can refer to [EncoderUsageExample2]()
+- You can refer to file UsageExampleForEncode.rest as an example.
 
 4.2 Add/change class
 --------------------
-  You can add any class in the API file if you want using below format in the .rest file.
-    - "your description for this class"
-	- <DoxyGen2RST class=ClassName>
-  If you want to remove the class from the wiki page,just remove it from the .rest file.	
-  For example,you can refer to [ISVCEncoder]()  
+- You can add any class in the API file if you want using below format in the .rest file.
+  ::
+
+    your description for this class
+    <DoxyGen2RST class=ClassName>
+
+- If you want to remove the class from the wiki page,just remove it from the .rest file.	
+- You can refer to file ISVCEncoder.rest as an example.
 
 4.3 Add/change structure
 ------------------------
- You can add any class in the API file if you want using below format in the .rest file.
-    - "your description for this structure"
-	- <DoxyGen2RST class=StructureName>
-  If you want to remove the class from the wiki page,just remove it from the .rest file.
-  It is the same with class.
+- You can add any class in the API file if you want using below format in the .rest file.
+  ::
+
+    your description for this structure
+    <DoxyGen2RST class=StructureName>
+- If you want to remove the class from the wiki page,just remove it from the .rest file.
+-  It is the same with class.
  
-4.4 Add new  structure
-------------------------
-   As each .rest configuration file maps to single wiki page, new .rest file is needed if you want 
-   to add new wiki page.You can use one of the existing .rest file as template.For how to place class,
-   structure, page etc.,please refer to 4.1~4.3.You need to add link in the home.rest for you new wiki 
-   page if you want by using below format in the home.rest:
-     - `YourWikiPage <wiki/YourWikiPageName>`_
+4.4 Add new  wiki page
+----------------------
+- As each .rest configuration file maps to a single wiki page, a new .rest file is needed if you want to add new wiki page.You can use one of the existing .rest file as template.
+- For how to place class,structure, page etc.,please refer to 4.1~4.3.
+- You need to add link in the home.rest for you new wiki page if you want by using below format in the home.rest:
+  ::
+
+  `YourWikiPage <wiki/YourWikiPageName>`_
    
-   You can refer to  for example. 
+- You can refer to home.rest as an example. 
 
 5.Tool Requirement
 ========================
