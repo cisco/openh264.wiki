@@ -159,7 +159,7 @@ Step 4: Push the wiki files to wiki repository
 
     your description for this structure
     <DoxyGen2RST struct=StructureName>
-- If you want to remove the class from the wiki page,just remove it from the .rest file.
+- If you want to remove the structure from the wiki page,just remove it from the .rest file.
 -  It is the same with class.
  
 4.4 Add new  wiki page
