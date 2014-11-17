@@ -6,16 +6,19 @@
 	
 1.Overview
 ===========
-- This page is for how to update wiki pages based on comments in the code.
-- Currently,automation tool for API comments to wiki pages is ready under ./openh264/docs/. 
-- Configuration files for tool are under ./openh264/docs/doxygen/.
-- And API files used for tool is under ./openh264/codec/api/svc/.
+  This page is for how to update wiki pages based on comments in the code.
+
+  Currently,automation tool for API comments to wiki pages is ready under ./openh264/docs/. 
+ 
+  Configuration files for tool are under ./openh264/docs/doxygen/.
+
+  And API files used for tool is under ./openh264/codec/api/svc/.
   
-- Section guide:
-  -- For tool requirement,please refer to section 5;
-  -- For how to update the wiki pages step by step, please refer to section 2;
-  -- For how to add Doxygen documentation format comments in the code,please refer to section 3.
-  -- For how to change the wiki page layout,please refer to section 4.
+
+  - For tool requirement,please refer to section 5;
+  - For how to update the wiki pages step by step, please refer to section 2;
+  - For how to add Doxygen documentation format comments in the code,please refer to section 3.
+  - For how to change the wiki page layout,please refer to section 4.
 	
 2.How to update
 ===============
