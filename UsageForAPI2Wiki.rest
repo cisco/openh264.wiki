@@ -5,25 +5,25 @@ This page is about the example of encoder usage
     :depth: 2
 
 	
-1.Brief
-========	
+1.Overview
+===========
+	
   This page is for how to update wiki pages based on comments in the code.
   Currently,automation tool for API comments to wiki pages is ready under ./openh264/docs/.
   Configuration files for tool are under ./openh264/docs/doxygen/.And API files used for tool is 
   under ./openh264/codec/api/svc/.
   
-  -- For tool requirement,please refer to section 5;
-  -- For how to update the wiki pages step by step, please refer to section 2;
-  -- For how to add Doxygen documentation format comments in the code,please refer to section 3.
-  -- For how to change the wiki page layout,please refer to section 4.
+  - For tool requirement,please refer to section 5;
+  - For how to update the wiki pages step by step, please refer to section 2;
+  - For how to add Doxygen documentation format comments in the code,please refer to section 3.
+  - For how to change the wiki page layout,please refer to section 4.
 	
 2.How to update
 ===============
 
 Step 1: Update comments using Doxygen documentation format
 ----------------------------------------------------------
-	In order to generate Doxygen style document for comments in the code,
-	you need to follow the Doxygen format.For example:
+  In order to generate Doxygen style document for comments in the code,you need to follow the Doxygen format.For example:
  
 ::
 
@@ -33,40 +33,50 @@ Step 1: Update comments using Doxygen documentation format
   * @return CM_RETURN: 0 - success; otherwise - failed;
   */
 		
-  For more detail,please refer to section 3.
+For more detail,please refer to section 3.
 
 Step 2: Generate xml files by Doxygen
 --------------------------------------
-    cd ./openh264/docs/doxygen
-	doxygen
+
+::
+
+  cd ./openh264/docs/doxygen
+  doxygen
  
-    And Doxygen will generate xml files under ./openh264/docs/doxygen/_doxygen/xml.
-	All those xml files will be used in step 3 by python script.
+And Doxygen will generate xml files under ./openh264/docs/doxygen/_doxygen/xml.
+All those xml files will be used in step 3 by python script.
     
 Step 3: generate wiki pages based on xml files
 ----------------------------------------------
-    cd ./openh264/docs
-	python doxygen2rst.py
-	
-	Wiki files will be generated under ./openh264/docs/wikipage.
-	Those files with suffix .rest will be push to wiki repository in step4.
-	For how to change the wiki page layout, please refer to section 4.
  
-Step 5: Push the wiki files to wiki repository
+::
+
+  cd ./openh264/docs
+  python doxygen2rst.py
+	
+Wiki files will be generated under ./openh264/docs/wikipage.
+Those files with suffix .rest will be push to wiki repository in step4.
+For how to change the wiki page layout, please refer to section 4.
+ 
+Step 4: Push the wiki files to wiki repository
 ----------------------------------------------
-   As wiki page  is also an repository, which is independent of the source code.
-   Take openh264 for example:
+
+The wiki page  is also a repository, which is independent of the source code.
+Take openh264 for example:
    - https://github.com/cisco/openh264.wiki.git  //repository for openh264 wiki page
    - https://github.com/cisco/openh264.git       //repository for openh264 source code
 
-   So you need to update the wiki repository with the latest wiki files under ./openh264/docs/wikipage.
-   - git clone  https://github.com/cisco/openh264.wiki.git  YouFolderForWiki
-   - copy wiki files from ./openh264/docs/wikipage/ and replace the files under YouFolderForWiki/
-   - git add -A
-   - git commit -m "you commit comment"
-   - git push origin master
+So you need to update the wiki repository with the latest wiki files under ./openh264/docs/wikipage.
+ 
+::
 
-   And you can check and edit the wiki page if you want.
+  git clone  https://github.com/cisco/openh264.wiki.git  YouFolderForWiki
+  copy wiki files from ./openh264/docs/wikipage/ and replace the files under YouFolderForWiki/
+  git add -A
+  git commit -m "you commit comment"
+  git push origin master
+
+And you can check and edit the wiki page if you want.
    
 	
 3.Doxygen documentation format
@@ -80,7 +90,7 @@ Step 5: Push the wiki files to wiki repository
    - @return: return value description.
    - @code ... @endcode:  example code.
    
-   For example:
+For example:
  
 ::
 
@@ -98,12 +108,12 @@ Step 5: Push the wiki files to wiki repository
   * @endcode
   */
   
-  For more detail about Doxygen documentation format,please refer to []()
-  
-  For Doxygen configration,please refer to []()
- 
-  Current API files setting in ./openh264/docs/doxygen/Doxyfile is:
-  INPUT  = ../../codec/api/svc/codec_api.h   ../../codec/api/svc/codec_app_def.h  ../../codec/api/svc/codec_def.h
+For more detail about Doxygen documentation format,please refer to []()
+For Doxygen configration,please refer to []()
+Current API files setting in ./openh264/docs/doxygen/Doxyfile is:
+::
+
+  INPUT  = ../../codec/api/svc/codec_api.h   ../../codec/api/svc/codec_app_def.h      ../../codec/api/svc/codec_def.h
 	
 4.Configuration files for python script
 =====================================
