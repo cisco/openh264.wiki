@@ -11,6 +11,7 @@
 - Configuration files for tool are under ./openh264/docs/doxygen/.
 - And API files used for tool is under ./openh264/codec/api/svc/.
   
+- Section guide:
   - For tool requirement,please refer to section 5;
   - For how to update the wiki pages step by step, please refer to section 2;
   - For how to add Doxygen documentation format comments in the code,please refer to section 3.
