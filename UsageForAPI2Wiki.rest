@@ -6,7 +6,7 @@
 	
 1.Overview
 ===========
-  This page is for how to update wiki pages based on comments in the code.
+  This page is about how to update wiki pages based on comments in the code.
 
   Currently,automation tool for API comments to wiki pages is ready under ./openh264/docs/. 
  
