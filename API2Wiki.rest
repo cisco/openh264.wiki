@@ -6,7 +6,7 @@
 	
 1.Overview
 ===========
-  This page is for how to update wiki pages based on comments in the code.
+  This page is about how to update wiki pages based on comments in the code.
 
   Currently,automation tool for API comments to wiki pages is ready under ./openh264/docs/. 
  
@@ -23,9 +23,9 @@
 2.How to update
 ===============
 
-Step 1: Update comments using Doxygen documentation format
+Step 1: Update API comments
 ----------------------------------------------------------
-- In order to generate Doxygen style document for comments in the code,you need to follow the Doxygen format.
+- In order to generate Doxygen style document for comments in code,you need to follow the Doxygen format.
 - For example:
   ::
 
@@ -34,6 +34,7 @@ Step 1: Update comments using Doxygen documentation format
     * @param  pParam basic encoder parameter
     * @return CM_RETURN: 0 - success; otherwise - failed;
     */
+    virtual int EXTAPI Initialize (const SEncParamBase* pParam) = 0;
 
 - For more detail,please refer to section 3.
 
@@ -157,8 +158,8 @@ Step 4: Push the wiki files to wiki repository
   ::
 
     your description for this structure
-    <DoxyGen2RST class=StructureName>
-- If you want to remove the class from the wiki page,just remove it from the .rest file.
+    <DoxyGen2RST struct=StructureName>
+- If you want to remove the structure from the wiki page,just remove it from the .rest file.
 -  It is the same with class.
  
 4.4 Add new  wiki page
@@ -179,19 +180,20 @@ Step 4: Push the wiki files to wiki repository
 5.1 Doxygen
 -----------
 - Doxygen is used to generate intermediate xml files which used in python script in next step.
-- Please go to doxugen official website [Doxygen](http://www.stack.nl/~dimitri/Doxygen/) , and choose correct package based on you OS.
+- Please go to doxugen official website [Doxygen](http://www.stack.nl/~dimitri/Doxygen/) , and choose correct package based on your OS.
 
 5.2 python
 ----------
-- Python script of this tool is used to transform the intermediate xml files into wiki format page.
-- Please go to python official website [Python](https://www.python.org/) and choose correct package bases on your OS.The default version of this tools is python 2.7.
-- In addition, lxml library is needed to parse xml files.You can run below command line to install lxml library.
+- Python script is another tool used to transform the intermediate xml files into wiki format page.
+- Please go to python official website [Python](https://www.python.org/) and choose correct package bases on your OS.
+- The default version of this tools is python 2.7.
+- In addition, lxml library is needed in order to parse xml files.You can run below command to install lxml library.
   ::
 
     For Mac OS or Windows:
     easy_install lxml
 
-- And you can refer to [lxml installation](http://lxml.de/installation.html)
+- For more detail about the lxml installation, please refer to [lxml installation](http://lxml.de/installation.html)
  
  
   
