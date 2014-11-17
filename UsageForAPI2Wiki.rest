@@ -30,7 +30,7 @@ Step 1: Update comments using Doxygen documentation format
   ::
 
     /**
-    * @brief  initial the encoder
+    * @brief  initialize the encoder
     * @param  pParam basic encoder parameter
     * @return CM_RETURN: 0 - success; otherwise - failed;
     */
@@ -56,7 +56,7 @@ Step 3: generate wiki pages based on xml files
     python doxygen2rst.py
 	
 - Wiki files will be generated under ./openh264/docs/wikipage.
-- Those files with suffix .rest will be push to wiki repository in step4.
+- Those files with suffix .rest will be push to wiki repository in step4 later.
 - For how to change the wiki page layout, please refer to section 4.
  
 Step 4: Push the wiki files to wiki repository
@@ -85,12 +85,11 @@ Step 4: Push the wiki files to wiki repository
 
    - ///> : for single line comment.
    - /** my comments */ : for multi-line comments.
-   - @page: new page in html page.Currently, tool can add more than one pages under single wiki page.	  
-   - @brief: brief introduction for class,structure, function or pages etc.
-   - @param: function parameters description.
+   - @page:   new page in html page. Currently, tool can add more than one pages under single wiki page.	  
+   - @brief:  brief introduction for class,structure,function or pages etc.
+   - @param:  function parameters description.
    - @return: return value description.
-   - @code ... @endcode:  example code.
-   
+   - @code ... @endcode:  example code. 
 - For example:
   ::
 
@@ -105,9 +104,11 @@ Step 4: Push the wiki files to wiki repository
     *  ASSERT_EQ (0, rv);
     * @endcode
     */
-  
-- For more detail about Doxygen documentation format,please refer to []()
-- For Doxygen configration,please refer to []()
+ 
+- For more detail about Doxygen documentation format,please refer to:
+  http://www.stack.nl/~dimitri/doxygen/manual/docblocks.html#specialblock
+- For Doxygen configuration,please refer to:
+  http://www.stack.nl/~dimitri/doxygen/manual/config.html
 - Current API files setting in ./openh264/docs/doxygen/Doxyfile is:
   ::
 
