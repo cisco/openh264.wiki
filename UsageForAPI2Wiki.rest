@@ -1,4 +1,3 @@
-This page is about the example of encoder usage
 
 .. contents:: 
     :local: 
@@ -28,32 +27,33 @@ Step 1: Update comments using Doxygen documentation format
 ----------------------------------------------------------
 - In order to generate Doxygen style document for comments in the code,you need to follow the Doxygen format.
 - For example:
-::
+  ::
 
-  /**
-  * @brief  initial the encoder
-  * @param  pParam basic encoder parameter
-  * @return CM_RETURN: 0 - success; otherwise - failed;
-  */
+    /**
+    * @brief  initial the encoder
+    * @param  pParam basic encoder parameter
+    * @return CM_RETURN: 0 - success; otherwise - failed;
+    */
 
 - For more detail,please refer to section 3.
 
 Step 2: Generate xml files by Doxygen
 --------------------------------------
-::
-
-  cd ./openh264/docs/doxygen
-  doxygen
+- Run below command:
+  ::
+    
+    cd ./openh264/docs/doxygen
+    doxygen
 
 - And Doxygen will generate xml files under ./openh264/docs/doxygen/_doxygen/xml.
 - All those xml files will be used in step 3 by python script.
     
 Step 3: generate wiki pages based on xml files
 ----------------------------------------------
-::
-
-  cd ./openh264/docs
-  python doxygen2rst.py
+- Run below command:
+  ::
+    cd ./openh264/docs
+    python doxygen2rst.py
 	
 - Wiki files will be generated under ./openh264/docs/wikipage.
 - Those files with suffix .rest will be push to wiki repository in step4.
@@ -64,17 +64,19 @@ Step 4: Push the wiki files to wiki repository
 
 - The wiki page  is also a repository, which is independent of the source code.
 - Take openh264 for example:
-   - https://github.com/cisco/openh264.wiki.git  //repository for openh264 wiki page
-   - https://github.com/cisco/openh264.git       //repository for openh264 source code
+  ::
+
+    https://github.com/cisco/openh264.wiki.git  //repository for openh264 wiki page
+    https://github.com/cisco/openh264.git       //repository for openh264 source code
 
 - So you need to update the wiki repository with the latest wiki files under ./openh264/docs/wikipage.
-::
+  ::
 
-  git clone  https://github.com/cisco/openh264.wiki.git  YouFolderForWiki
-  copy wiki files from ./openh264/docs/wikipage/ and replace the files under YouFolderForWiki/
-  git add -A
-  git commit -m "you commit comment"
-  git push origin master
+    git clone  https://github.com/cisco/openh264.wiki.git  YouFolderForWiki
+    copy wiki files from ./openh264/docs/wikipage/ and replace the files under YouFolderForWiki/
+    git add -A
+    git commit -m "you commit comment"
+    git push origin master
 
 - And you can check and edit the wiki page if you want.
 	
@@ -89,40 +91,40 @@ Step 4: Push the wiki files to wiki repository
    - @return: return value description.
    - @code ... @endcode:  example code.
    
-For example:
-::
+- For example:
+  ::
 
-  /**
-  * @page EncoderUsageExample1
-  *
-  * @brief  use basic parameter
-  *
-  * Step1:setup encoder
-  * @code
-  *  int rv = WelsCreateSVCEncoder (&encoder_);
-  *  ASSERT_EQ (0, rv);
-  * @endcode
-  */
+    /**
+    * @page EncoderUsageExample1
+    *
+    * @brief  use basic parameter
+    *
+    * Step1:setup encoder
+    * @code
+    *  int rv = WelsCreateSVCEncoder (&encoder_);
+    *  ASSERT_EQ (0, rv);
+    * @endcode
+    */
   
 - For more detail about Doxygen documentation format,please refer to []()
 - For Doxygen configration,please refer to []()
 - Current API files setting in ./openh264/docs/doxygen/Doxyfile is:
-::
+  ::
 
-  INPUT  = ../../codec/api/svc/codec_api.h   ../../codec/api/svc/codec_app_def.h      ../../codec/api/svc/codec_def.h
+    INPUT  = ../../codec/api/svc/codec_api.h ../../codec/api/svc/codec_app_def.h     ../../codec/api/svc/codec_def.h
 	
 4.Configuration files for python script
 =====================================
 - Configuration files are used to designed the wiki page layout.
 - Current configuration files for python script are listed as below:
-::
+  ::
  
-  Home.rest        for wiki home page
-  ISVEncoder.rest  for class ISVCEncoder wiki page
-  ISVDecoder.rest  for class ISVCDecoder wiki page
-  UsageExampleFoEnecoder.rest  for encoder example usage wiki page
-  UsageExampleForDecoder.rest  for decoder example usage wiki page
-  Note: each .rest configuration file maps to single wiki page. 
+    Home.rest        for wiki home page
+    ISVEncoder.rest  for class ISVCEncoder wiki page
+    ISVDecoder.rest  for class ISVCDecoder wiki page
+    UsageExampleFoEnecoder.rest  for encoder example usage wiki page
+    UsageExampleForDecoder.rest  for decoder example usage wiki page
+    Note: each .rest configuration file maps to single wiki page. 
   
 - You can add class, structure and page in any position of wiki pages.
 
