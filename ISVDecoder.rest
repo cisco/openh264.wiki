@@ -160,11 +160,11 @@ DECODER_OPTION.
 |pOption    |void *                |             |
 +-----------+----------------------+-------------+
 
-.. _`DecodeFrame2()`: ISVCDecoder#wiki-ref-1a8a2809ee3b6df4aeae60a5e5bb48f240
+.. _`DecodeFrame2()`: ISVCDecoder.html#ref-1a8a2809ee3b6df4aeae60a5e5bb48f240
 
-.. _`DECODER_OPTION`: TypesAndStructures#wiki-ref-1a218da3bf15cd95680f87cbec575da3b8
+.. _`DECODER_OPTION`: TypesAndStructures.html#ref-1a218da3bf15cd95680f87cbec575da3b8
 
-.. _`SDecodingParam`: TypesAndStructures
+.. _`SDecodingParam`: TypesAndStructures.html#sdecodingparam
 
-.. _`SBufferInfo`: TypesAndStructures
+.. _`SBufferInfo`: TypesAndStructures.html#sbufferinfo
 

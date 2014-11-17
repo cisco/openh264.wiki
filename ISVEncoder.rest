@@ -143,13 +143,13 @@ ENCODER_OPTION.
 
 
 
-.. _`SEncParamExt`: TypesAndStructures
+.. _`SEncParamExt`: TypesAndStructures.html#sencparamext
 
-.. _`ENCODER_OPTION`: TypesAndStructures#wiki-ref-1af450b46a3ff3622f890a12fc16b9a5e0
+.. _`ENCODER_OPTION`: TypesAndStructures.html#ref-1af450b46a3ff3622f890a12fc16b9a5e0
 
-.. _`SSourcePicture`: TypesAndStructures
+.. _`SSourcePicture`: TypesAndStructures.html#ssourcepicture
 
-.. _`SEncParamBase`: TypesAndStructures
+.. _`SEncParamBase`: TypesAndStructures.html#sencparambase
 
-.. _`SFrameBSInfo`: TypesAndStructures
+.. _`SFrameBSInfo`: TypesAndStructures.html#sframebsinfo
 
