@@ -8,7 +8,7 @@ This file describes the interface of ISVCEncoder
 Methods(ISVCEncoder)
 ============================
 
- ISVCEncoder 
+ Class:ISVCEncoder 
 ====================
 
 
@@ -230,13 +230,73 @@ ENCODER_OPTION.
 |           |                      |                                                                               |
 +-----------+----------------------+-------------------------------------------------------------------------------+
 
-.. _`SEncParamExt`: TypesAndStructures#sencparamext
+
+Function
+===========================
+WelsCreateSVCEncoder
+--------------------
+
+.. _ref-1a07a5b2c9447cc1760c75c3506604d96f:
+
+WelsCreateSVCEncoder
+--------------------
+
+Create encoder.
+
+
+
+
+
+    | Return:
+    | 0 - success; otherwise - failed;
+    | 
+
+
+
++-----------+---------------------+-------------+
+|Name       |Type                 |Descritpion  |
++-----------+---------------------+-------------+
+|ppEncoder  | `ISVCEncoder`_  **  |encoder      |
+|           |                     |             |
++-----------+---------------------+-------------+
+
+
+WelsDestroySVCEncoder
+---------------------
+
+.. _ref-1a62a17ce26ececd1418f88723e10fb585:
+
+WelsDestroySVCEncoder
+--------------------
+
+Destroy encoder.
+
+
+
+
+
+    | Return:
+    | void
+    | 
+
+
+
++----------+--------------------+-------------+
+|Name      |Type                |Descritpion  |
++----------+--------------------+-------------+
+|pEncoder  | `ISVCEncoder`_  *  |encoder      |
+|          |                    |             |
++----------+--------------------+-------------+
 
 .. _`ENCODER_OPTION`: TypesAndStructures#encoder_option
 
-.. _`SSourcePicture`: TypesAndStructures#ssourcepicture
+.. _`ISVCEncoder`: ISVCEncoder#classisvcencoder
 
 .. _`SEncParamBase`: TypesAndStructures#sencparambase
+
+.. _`SEncParamExt`: TypesAndStructures#sencparamext
+
+.. _`SSourcePicture`: TypesAndStructures#ssourcepicture
 
 .. _`SFrameBSInfo`: TypesAndStructures#sframebsinfo
 

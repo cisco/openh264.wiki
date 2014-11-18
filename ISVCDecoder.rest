@@ -8,7 +8,7 @@ This file describes the interface of ISVCDecoder
 Methods(ISVCDecoder)
 ============================
 
- ISVCDecoder 
+ Class:ISVCDecoder 
 ====================
 
 
@@ -252,11 +252,100 @@ DECODER_OPTION.
 +-----------+----------------------+--------------------------------------------------------------------+
 
 
-.. _`DecodeFrame2()`: ISVCDecoder#isvcdecoder
+Function
+============================
+WelsGetDecoderCapability
+------------------------
+
+.. _ref-1af39c64b5197c73dc39336fdb40a4172f:
+
+WelsGetDecoderCapability
+--------------------
+
+Get the capability of decoder.
+
+
+
+
+
+    | Return:
+    | 0 - success; otherwise - failed;
+    | 
+
+
+
++----------------+---------------------------+--------------------+
+|Name            |Type                       |Descritpion         |
++----------------+---------------------------+--------------------+
+|pDecCapability  | `SDecoderCapability`_  *  |decoder capability  |
+|                |                           |                    |
++----------------+---------------------------+--------------------+
+
+
+WelsCreateDecoder
+-----------------
+
+.. _ref-1a3c9b039f2437daa5e6163dc3014fadaa:
+
+WelsCreateDecoder
+--------------------
+
+Create decoder.
+
+
+
+
+
+    | Return:
+    | 0 - success; otherwise - failed;
+    | 
+
+
+
++-----------+---------------------+-------------+
+|Name       |Type                 |Descritpion  |
++-----------+---------------------+-------------+
+|ppDecoder  | `ISVCDecoder`_  **  |decoder      |
+|           |                     |             |
++-----------+---------------------+-------------+
+
+
+WelsDestroyDecoder
+------------------
+
+.. _ref-1ace0c8ea3f315d1cc881ea92c59b8d715:
+
+WelsDestroyDecoder
+--------------------
+
+Destroy decoder.
+
+
+
+
+
+    | Return:
+    | void
+    | 
+
+
+
++----------+--------------------+-------------+
+|Name      |Type                |Descritpion  |
++----------+--------------------+-------------+
+|pDecoder  | `ISVCDecoder`_  *  |decoder      |
+|          |                    |             |
++----------+--------------------+-------------+
+
+.. _`DecodeFrame2()`: ISVCDecoder#classisvcdecoder
+
+.. _`ISVCDecoder`: ISVCDecoder#classisvcdecoder
+
+.. _`SDecoderCapability`: TypesAndStructures#sdecodercapability
+
+.. _`SBufferInfo`: TypesAndStructures#sbufferinfo
 
 .. _`DECODER_OPTION`: TypesAndStructures#decoder_option
 
 .. _`SDecodingParam`: TypesAndStructures#sdecodingparam
-
-.. _`SBufferInfo`: TypesAndStructures#sbufferinfo
 
