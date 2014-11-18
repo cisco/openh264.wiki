@@ -6,14 +6,14 @@
 SEncParamExt
 ====================
 
-SVC Encoding Parameters extention
+SVC Encoding Parameters extention.
 
 
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
 |Name                        |Type                       |Descritpion                                                                      |
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
-|iUsageType                  | `EUsageType`_             |application type;// CAMERA_VIDEO_REAL_TIME: //camera video signal;               |
-|                            |                           |SCREEN_CONTENT_REAL_TIME: screen content signal;                                 |
+|iUsageType                  | `EUsageType`_             |application type;1.CAMERA_VIDEO_REAL_TIME:camera video                           |
+|                            |                           |signal;2.SCREEN_CONTENT_REAL_TIME:screen content signal;                         |
 |                            |                           |                                                                                 |
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
 |iPicWidth                   |int                        |width of picture in luminance samples (the maximum of all layers if multiple     |
@@ -36,7 +36,7 @@ SVC Encoding Parameters extention
 |iTemporalLayerNum           |int                        |temporal layer number, max temporal layer = 4                                    |
 |                            |                           |                                                                                 |
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
-|iSpatialLayerNum            |int                        |spatial layer number, 1<= iSpatialLayerNum <= MAX_SPATIAL_LAYER_NUM,             |
+|iSpatialLayerNum            |int                        |spatial layer number,1<= iSpatialLayerNum <= MAX_SPATIAL_LAYER_NUM,              |
 |                            |                           |MAX_SPATIAL_LAYER_NUM = 4                                                        |
 |                            |                           |                                                                                 |
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
@@ -75,20 +75,20 @@ SVC Encoding Parameters extention
 |iMaxQp                      |int                        |the maximum QP encoder supports                                                  |
 |                            |                           |                                                                                 |
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
-|iMinQp                      |int                        |The minmum QP encoder supports.                                                  |
+|iMinQp                      |int                        |the minmum QP encoder supports                                                   |
 |                            |                           |                                                                                 |
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
-|uiMaxNalSize                |unsigned int               |The maximum NAL size. This value should be not 0 for dynamic slice mode.         |
+|uiMaxNalSize                |unsigned int               |the maximum NAL size. This value should be not 0 for dynamic slice mode          |
 |                            |                           |                                                                                 |
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
 |bEnableLongTermReference    |bool                       |1: on, 0: off                                                                    |
 |                            |                           |                                                                                 |
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
-|iLTRRefNum                  |int                        |The number of LTR(long term reference),TODO: not supported to set it arbitrary   |
-|                            |                           |yet.                                                                             |
+|iLTRRefNum                  |int                        |the number of LTR(long term reference),TODO: not supported to set it arbitrary   |
+|                            |                           |yet                                                                              |
 |                            |                           |                                                                                 |
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
-|iLtrMarkPeriod              |unsigned int               |The LTR marked period that is used in feedback.                                  |
+|iLtrMarkPeriod              |unsigned int               |the LTR marked period that is used in feedback.                                  |
 |                            |                           |                                                                                 |
 +----------------------------+---------------------------+---------------------------------------------------------------------------------+
 |iMultipleThreadIdc          |unsigned short             |1 # 0: auto(dynamic imp. internal encoder); 1: multiple threads imp. disabled;   |
@@ -128,7 +128,7 @@ DECODER_OPTION
 ====================
 
 
-Option types introduced in decoder application
+Option types introduced in decoder application.
 
 +---------------------------------------+-------------+--------------------------------------------------------------------------+
 |Name                                   |Initializer  |Descritpion                                                               |
@@ -166,7 +166,7 @@ Option types introduced in decoder application
 |                                       |             |receives log messages                                                     |
 |                                       |             |                                                                          |
 +---------------------------------------+-------------+--------------------------------------------------------------------------+
-|DECODER_OPTION_TRACE_CALLBACK_CONTEXT  |             |Context info of trace callbac.                                            |
+|DECODER_OPTION_TRACE_CALLBACK_CONTEXT  |             |context info of trace callbac                                             |
 |                                       |             |                                                                          |
 +---------------------------------------+-------------+--------------------------------------------------------------------------+
 |DECODER_OPTION_GET_STATISTICS          |             |                                                                          |
@@ -175,13 +175,13 @@ Option types introduced in decoder application
 SDecodingParam
 ====================
 
-SVC Decoding Parameters, reserved here and potential applicable in the future
+SVC Decoding Parameters, reserved here and potential applicable in the future.
 
 
 +---------------------+------------------------+----------------------------------------------------------------------------------+
 |Name                 |Type                    |Descritpion                                                                       |
 +---------------------+------------------------+----------------------------------------------------------------------------------+
-|pFileNameRestructed  |char *                  |File name of restructed frame used for PSNR calculation based debug.              |
+|pFileNameRestructed  |char *                  |file name of reconstructed frame used for PSNR calculation based debug            |
 |                     |                        |                                                                                  |
 +---------------------+------------------------+----------------------------------------------------------------------------------+
 |eOutputColorFormat   | `EVideoFormatType`_    |color space format to be outputed, EVideoFormatType specified in `codec_def.h`_   |
@@ -190,20 +190,20 @@ SVC Decoding Parameters, reserved here and potential applicable in the future
 |uiCpuLoad            |unsigned int            |CPU load.                                                                         |
 |                     |                        |                                                                                  |
 +---------------------+------------------------+----------------------------------------------------------------------------------+
-|uiTargetDqLayer      |unsigned char           |Setting target dq layer id.                                                       |
+|uiTargetDqLayer      |unsigned char           |setting target dq layer id                                                        |
 |                     |                        |                                                                                  |
 +---------------------+------------------------+----------------------------------------------------------------------------------+
-|eEcActiveIdc         | `ERROR_CON_IDC`_       |Whether active error concealment feature in decoder.                              |
+|eEcActiveIdc         | `ERROR_CON_IDC`_       |whether active error concealment feature in decoder                               |
 |                     |                        |                                                                                  |
 +---------------------+------------------------+----------------------------------------------------------------------------------+
-|sVideoProperty       | `SVideoProperty`_      |Video stream property.                                                            |
+|sVideoProperty       | `SVideoProperty`_      |video stream property                                                             |
 |                     |                        |                                                                                  |
 +---------------------+------------------------+----------------------------------------------------------------------------------+
 
 SSourcePicture
 ====================
 
-structure for source picture
+Structure for source picture.
 
 
 +--------------+-----------------+-------------------------------------+
@@ -233,7 +233,7 @@ ENCODER_OPTION
 ====================
 
 
-Option types introduced in SVC encoder application
+Option types introduced in SVC encoder application.
 
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
 |Name                                       |Initializer  |Descritpion                                                                       |
@@ -244,14 +244,14 @@ Option types introduced in SVC encoder application
 |                                           |             |the desired IDR period, must be multiple of (2^temporal_layer)                    |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_SVC_ENCODE_PARAM_BASE       |             |Structure of Base Param.                                                          |
+|ENCODER_OPTION_SVC_ENCODE_PARAM_BASE       |             |structure of Base Param                                                           |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_SVC_ENCODE_PARAM_EXT        |             |Structure of Extension Param.                                                     |
+|ENCODER_OPTION_SVC_ENCODE_PARAM_EXT        |             |structure of Extension Param                                                      |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_FRAME_RATE                  |             |Maximal input frame rate, current supported range: MAX_FRAME_RATE =               |
-|                                           |             |30,MIN_FRAME_RATE = 1.                                                            |
+|ENCODER_OPTION_FRAME_RATE                  |             |maximal input frame rate, current supported range: MAX_FRAME_RATE =               |
+|                                           |             |30,MIN_FRAME_RATE = 1                                                             |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
 |ENCODER_OPTION_BITRATE                     |             |                                                                                  |
@@ -265,16 +265,16 @@ Option types introduced in SVC encoder application
 |ENCODER_PADDING_PADDING                    |             |0:disable padding;1:padding                                                       |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_PROFILE                     |             |Assgin the profile for each layer.                                                |
+|ENCODER_OPTION_PROFILE                     |             |assgin the profile for each layer                                                 |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_LEVEL                       |             |Assgin the level for each layer.                                                  |
+|ENCODER_OPTION_LEVEL                       |             |assgin the level for each layer                                                   |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_NUMBER_REF                  |             |The number of refererence frame.                                                  |
+|ENCODER_OPTION_NUMBER_REF                  |             |the number of refererence frame                                                   |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_DELIVERY_STATUS             |             |The delivery info which is a feedback from app level.                             |
+|ENCODER_OPTION_DELIVERY_STATUS             |             |the delivery info which is a feedback from app level                              |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
 |ENCODER_LTR_RECOVERY_REQUEST               |             |                                                                                  |
@@ -283,8 +283,8 @@ Option types introduced in SVC encoder application
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
 |ENCODER_LTR_MARKING_PERIOD                 |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_LTR                         |             |0:not enable LTR;larger than 0 enable LTR; LTR number is fixed to be 2 in         |
-|                                           |             |current encoder                                                                   |
+|ENCODER_OPTION_LTR                         |             |0:disable LTR;larger than 0 enable LTR; LTR number is fixed to be 2 in current    |
+|                                           |             |encoder                                                                           |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
 |ENCODER_OPTION_COMPLEXITY                  |             |                                                                                  |
@@ -318,7 +318,7 @@ Option types introduced in SVC encoder application
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
 |ENCODER_OPTION_CURRENT_PATH                |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_DUMP_FILE                   |             |Dump layer reconstruct frame to a specified file.                                 |
+|ENCODER_OPTION_DUMP_FILE                   |             |dump layer reconstruct frame to a specified file                                  |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
 |ENCODER_OPTION_TRACE_LEVEL                 |             |trace info based on the trace level                                               |
@@ -328,13 +328,13 @@ Option types introduced in SVC encoder application
 |                                           |             |receives log messages                                                             |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_TRACE_CALLBACK_CONTEXT      |             |Context info of trace callback.                                                   |
+|ENCODER_OPTION_TRACE_CALLBACK_CONTEXT      |             |context info of trace callback                                                    |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
 |ENCODER_OPTION_GET_STATISTICS              |             |read only                                                                         |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
-|ENCODER_OPTION_STATISTICS_LOG_INTERVAL     |             |log interval in milliseconds                                                      |
+|ENCODER_OPTION_STATISTICS_LOG_INTERVAL     |             |log interval in millisecond                                                       |
 |                                           |             |                                                                                  |
 +-------------------------------------------+-------------+----------------------------------------------------------------------------------+
 |ENCODER_OPTION_IS_LOSSLESS_LINK            |             |advanced algorithmetic settings                                                   |
@@ -343,6 +343,8 @@ Option types introduced in SVC encoder application
 
 SBufferInfo
 ====================
+
+Buffer info.
 
 
 +---------------+-----------------------+------------------------------------------------------------+
@@ -354,21 +356,21 @@ SBufferInfo
 |sSystemBuffer  | `SSysMEMBuffer`_      |memory info for one picture                                 |
 |               |                       |                                                            |
 +---------------+-----------------------+------------------------------------------------------------+
-|UsrData        |union SBufferInfo::@2  |Output buffer info.                                         |
+|UsrData        |union SBufferInfo::@2  |output buffer info                                          |
 |               |                       |                                                            |
 +---------------+-----------------------+------------------------------------------------------------+
 
 SEncParamBase
 ====================
 
-SVC Encoding Parameters
+SVC Encoding Parameters.
 
 
 +----------------+------------------+-------------------------------------------------------------------------------+
 |Name            |Type              |Descritpion                                                                    |
 +----------------+------------------+-------------------------------------------------------------------------------+
-|iUsageType      | `EUsageType`_    |application type;// CAMERA_VIDEO_REAL_TIME: //camera video signal;             |
-|                |                  |SCREEN_CONTENT_REAL_TIME: screen content signal;                               |
+|iUsageType      | `EUsageType`_    |application type;1.CAMERA_VIDEO_REAL_TIME:camera video signal;                 |
+|                |                  |2.SCREEN_CONTENT_REAL_TIME:screen content signal;                              |
 |                |                  |                                                                               |
 +----------------+------------------+-------------------------------------------------------------------------------+
 |iPicWidth       |int               |width of picture in luminance samples (the maximum of all layers if multiple   |
@@ -392,30 +394,32 @@ SVC Encoding Parameters
 SFrameBSInfo
 ====================
 
-frame bit stream info
+Frame bit stream info.
 
 
-+-------------+-----------------------+---------------------------------------------------------------------------------+
-|Name         |Type                   |Descritpion                                                                      |
-+-------------+-----------------------+---------------------------------------------------------------------------------+
-|iTemporalId  |int                    |Temporal ID.                                                                     |
-|             |                       |                                                                                 |
-+-------------+-----------------------+---------------------------------------------------------------------------------+
-|iSubSeqId    |int                    |refer to D.2.11 Sub-sequence information SEI message semantics                   |
-|             |                       |                                                                                 |
-|             |                       |The sub sequence layers are ordered hierarchically based on their dependency on  |
-|             |                       |each other so that any picture in a layer shall not be predicted from any        |
-|             |                       |picture on any higher layer.                                                     |
-|             |                       |                                                                                 |
-+-------------+-----------------------+---------------------------------------------------------------------------------+
-|iLayerNum    |int                    |                                                                                 |
-+-------------+-----------------------+---------------------------------------------------------------------------------+
-|sLayerInfo   | `SLayerBSInfo`_       |                                                                                 |
-+-------------+-----------------------+---------------------------------------------------------------------------------+
-|eFrameType   | `EVideoFrameType`_    |                                                                                 |
-+-------------+-----------------------+---------------------------------------------------------------------------------+
-|uiTimeStamp  |long long              |                                                                                 |
-+-------------+-----------------------+---------------------------------------------------------------------------------+
++-------------------+-----------------------+---------------------------------------------------------------------------------+
+|Name               |Type                   |Descritpion                                                                      |
++-------------------+-----------------------+---------------------------------------------------------------------------------+
+|iTemporalId        |int                    |temporal ID                                                                      |
+|                   |                       |                                                                                 |
++-------------------+-----------------------+---------------------------------------------------------------------------------+
+|iSubSeqId          |int                    |refer to D.2.11 Sub-sequence information SEI message semantics                   |
+|                   |                       |                                                                                 |
+|                   |                       |The sub sequence layers are ordered hierarchically based on their dependency on  |
+|                   |                       |each other so that any picture in a layer shall not be predicted from any        |
+|                   |                       |picture on any higher layer.                                                     |
+|                   |                       |                                                                                 |
++-------------------+-----------------------+---------------------------------------------------------------------------------+
+|iLayerNum          |int                    |                                                                                 |
++-------------------+-----------------------+---------------------------------------------------------------------------------+
+|sLayerInfo         | `SLayerBSInfo`_       |                                                                                 |
++-------------------+-----------------------+---------------------------------------------------------------------------------+
+|eFrameType         | `EVideoFrameType`_    |                                                                                 |
++-------------------+-----------------------+---------------------------------------------------------------------------------+
+|iFrameSizeInBytes  |int                    |                                                                                 |
++-------------------+-----------------------+---------------------------------------------------------------------------------+
+|uiTimeStamp        |long long              |                                                                                 |
++-------------------+-----------------------+---------------------------------------------------------------------------------+
 
 .. _`ERROR_CON_IDC`: TypesAndStructures.html#ref-1a7dc5fa1902e01e93c469fbdcdb9332d3
 

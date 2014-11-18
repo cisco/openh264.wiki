@@ -1,7 +1,7 @@
 This file describes the interface of ISVCDecoder
 
-.. contents:: 
-    :local: 
+.. contents::
+    :local:
     :depth: 2
 
 
@@ -13,7 +13,7 @@ Methods(ISVCDecoder)
 Initialize
 --------------------
 
-initilaize decoder
+Initilaize decoder.
 
 
 +--------+----------------------------+-----------------------+
@@ -28,7 +28,7 @@ initilaize decoder
 Uninitialize
 --------------------
 
-uninitialize the decoder
+Uninitialize the decoder.
 
 
 
@@ -37,7 +37,7 @@ uninitialize the decoder
 DecodeFrame
 --------------------
 
-to do ...
+Decode one frame.
 
 
 +---------+-----------------------+--------------------------------------+
@@ -46,7 +46,7 @@ to do ...
 |pSrc     |const unsigned char *  |the h264 stream to be decoded         |
 |         |                       |                                      |
 +---------+-----------------------+--------------------------------------+
-|iSrcLen  |const int              |the length of h264 steam              |
+|iSrcLen  |const int              |the length of h264 stream             |
 |         |                       |                                      |
 +---------+-----------------------+--------------------------------------+
 |ppDst    |unsigned char **       |buffer pointer of decoded data (YUV)  |
@@ -67,27 +67,27 @@ to do ...
 DecodeFrame2
 --------------------
 
-for slice level `DecodeFrame2()`_ (4 parameters input), whatever the function return value is, the outputted data
-of I420 format will only be available when pDstInfo->iBufferStatus == 1,. (e.g.,
-in multi-slice cases, only when the whole picture is completely reconstructed,
-this variable would be set as 1.)
+For slice level `DecodeFrame2()`_ (4 parameters input), whatever the function return value is, the output data of
+I420 format will only be available when pDstInfo->iBufferStatus == 1,. (e.g., in
+multi-slice cases, only when the whole picture is completely reconstructed, this
+variable would be set equal to 1.)
 
 
-+----------+-----------------------+-----------------------------------------------------------+
-|Name      |Type                   |Descritpion                                                |
-+----------+-----------------------+-----------------------------------------------------------+
-|pSrc      |const unsigned char *  |the h264 stream to be decoded                              |
-|          |                       |                                                           |
-+----------+-----------------------+-----------------------------------------------------------+
-|iSrcLen   |const int              |the length of h264 steam                                   |
-|          |                       |                                                           |
-+----------+-----------------------+-----------------------------------------------------------+
-|ppDst     |unsigned char **       |buffer pointer of decoded data (YUV)                       |
-|          |                       |                                                           |
-+----------+-----------------------+-----------------------------------------------------------+
-|pDstInfo  | `SBufferInfo`_  *     |information provided to API including width, height, etc.  |
-|          |                       |                                                           |
-+----------+-----------------------+-----------------------------------------------------------+
++----------+-----------------------+--------------------------------------------------+
+|Name      |Type                   |Descritpion                                       |
++----------+-----------------------+--------------------------------------------------+
+|pSrc      |const unsigned char *  |the h264 stream to be decoded                     |
+|          |                       |                                                  |
++----------+-----------------------+--------------------------------------------------+
+|iSrcLen   |const int              |the length of h264 stream                         |
+|          |                       |                                                  |
++----------+-----------------------+--------------------------------------------------+
+|ppDst     |unsigned char **       |buffer pointer of decoded data (YUV)              |
+|          |                       |                                                  |
++----------+-----------------------+--------------------------------------------------+
+|pDstInfo  | `SBufferInfo`_  *     |information provided to API(width, height, etc.)  |
+|          |                       |                                                  |
++----------+-----------------------+--------------------------------------------------+
 
 .. _ref-1a99b92c661d5e4c0756d3af12db232518:
 
@@ -104,10 +104,10 @@ syntax.
 |pSrc      |const unsigned char *  |the h264 stream to be decoded  |
 |          |                       |                               |
 +----------+-----------------------+-------------------------------+
-|iSrcLen   |const int              |the length of h264 steam       |
+|iSrcLen   |const int              |the length of h264 stream      |
 |          |                       |                               |
 +----------+-----------------------+-------------------------------+
-|pDstInfo  |SParserBsInfo *        |to do ..                       |
+|pDstInfo  |SParserBsInfo *        |bit stream info                |
 |          |                       |                               |
 +----------+-----------------------+-------------------------------+
 
@@ -116,7 +116,7 @@ syntax.
 DecodeFrameEx
 --------------------
 
-this API does not work for now!! This is for future use to support non-I420
+This API does not work for now!! This is for future use to support non-I420
 color format output.
 
 
@@ -126,7 +126,7 @@ color format output.
 |pSrc          |const unsigned char *  |the h264 stream to be decoded         |
 |              |                       |                                      |
 +--------------+-----------------------+--------------------------------------+
-|iSrcLen       |const int              |the length of h264 steam              |
+|iSrcLen       |const int              |the length of h264 stream             |
 |              |                       |                                      |
 +--------------+-----------------------+--------------------------------------+
 |pDst          |unsigned char *        |buffer pointer of decoded data (YUV)  |
@@ -135,7 +135,7 @@ color format output.
 |iDstStride    |int                    |output stride                         |
 |              |                       |                                      |
 +--------------+-----------------------+--------------------------------------+
-|iDstLen       |int &                  |to do ...                             |
+|iDstLen       |int &                  |bit stream info                       |
 |              |                       |                                      |
 +--------------+-----------------------+--------------------------------------+
 |iWidth        |int &                  |output width                          |
@@ -153,7 +153,7 @@ color format output.
 SetOption
 --------------------
 
-set option for decoder, detail option type, please refer to enumurate
+Set option for decoder, detail option type, please refer to enumurate
 DECODER_OPTION.
 
 
@@ -171,7 +171,7 @@ DECODER_OPTION.
 GetOption
 --------------------
 
-get option for decoder, detail option type, please refer to enumurate
+Get option for decoder, detail option type, please refer to enumurate
 DECODER_OPTION.
 
 

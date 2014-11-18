@@ -1,14 +1,14 @@
 This page is about the example of encoder usage
 
-.. contents:: 
-    :local: 
+.. contents::
+    :local:
     :depth: 2
 
 
 Encoder Usage Example-1
 ============================
 
-    - use basic parameter
+    - An example for using encoder with basic parameter
 
 
 
@@ -20,7 +20,7 @@ Step1:setup encoder
   ASSERT_EQ (0, rv);
   ASSERT_TRUE (encoder_ != NULL);
 
-Step2:initilize by using base parameter
+Step2:initilize with basic parameter
 
 ::
 
@@ -34,13 +34,13 @@ Step2:initilize by using base parameter
   param.iInputCsp = videoFormatI420;
   encoder_->Initialize (&param);
 
-Step3:set option, you aslo call SetOption during encoding
+Step3:set option, set option during encoding process
 
 ::
 
   encoder_->SetOption (ENCODER_OPTION_TRACE_LEVEL, &g_LevelSetting);
 
-Step4: encoding and store ouput bistream
+Step4: encode and store ouput bistream
 
 ::
 
@@ -84,12 +84,12 @@ Step5:teardown encoder
 Encoder Usage Example-2
 ============================
 
-    - Use extension parameter.
+    - An example for using the encoder with extension parameter.
     - The same operation on Step 1,3,4,5 with Example-1
 
 
 
-Step 2:initialize by using extension parameter
+Step 2:initialize with extension parameter
 
 ::
 
