@@ -233,8 +233,6 @@ ENCODER_OPTION.
 
 Global functions
 ===========================
-WelsCreateSVCEncoder
---------------------
 
 .. _ref-1a07a5b2c9447cc1760c75c3506604d96f:
 
@@ -261,8 +259,6 @@ Create encoder.
 +-----------+---------------------+-------------+
 
 
-WelsDestroySVCEncoder
----------------------
 
 .. _ref-1a62a17ce26ececd1418f88723e10fb585:
 

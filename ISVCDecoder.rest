@@ -254,8 +254,7 @@ DECODER_OPTION.
 
 Global functions
 ============================
-WelsGetDecoderCapability
-------------------------
+
 
 .. _ref-1af39c64b5197c73dc39336fdb40a4172f:
 
@@ -282,8 +281,6 @@ Get the capability of decoder.
 +----------------+---------------------------+--------------------+
 
 
-WelsCreateDecoder
------------------
 
 .. _ref-1a3c9b039f2437daa5e6163dc3014fadaa:
 
@@ -310,8 +307,6 @@ Create decoder.
 +-----------+---------------------+-------------+
 
 
-WelsDestroyDecoder
-------------------
 
 .. _ref-1ace0c8ea3f315d1cc881ea92c59b8d715:
 
