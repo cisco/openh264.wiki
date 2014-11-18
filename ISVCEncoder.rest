@@ -20,6 +20,14 @@ Initialize
 Initialize the encoder.
 
 
+
+
+
+CM_RETURN: 0 - success; otherwise - failed;
+
+
+
+
 +--------+---------------------------+-------------------------+
 |Name    |Type                       |Descritpion              |
 +--------+---------------------------+-------------------------+
@@ -33,6 +41,14 @@ InitializeExt
 --------------------
 
 Initilaize encoder by using extension parameters.
+
+
+
+
+
+CM_RETURN: 0 - success; otherwise - failed;
+
+
 
 
 +--------+--------------------------+---------------------------------+
@@ -50,6 +66,14 @@ GetDefaultParams
 Get the default extension parameters. If you want to change some parameters of
 encoder, firstly you need to get the default encoding parameters, after that you
 can change part of parameters you want to.
+
+
+
+
+
+CM_RETURN: 0 - success; otherwise - failed;
+
+
 
 
 +--------+---------------------+---------------------------------+
@@ -76,6 +100,14 @@ EncodeFrame
 Encode one frame.
 
 
+
+
+
+0 - success; otherwise -failed;
+
+
+
+
 +----------+----------------------------+--------------------------------------------------------------------------------+
 |Name      |Type                        |Descritpion                                                                     |
 +----------+----------------------------+--------------------------------------------------------------------------------+
@@ -97,6 +129,14 @@ EncodeParameterSets
 Encode the parameters from output bit stream.
 
 
+
+
+
+0 - success; otherwise - failed;
+
+
+
+
 +---------+---------------------+-------------------+
 |Name     |Type                 |Descritpion        |
 +---------+---------------------+-------------------+
@@ -110,6 +150,14 @@ ForceIntraFrame
 --------------------
 
 Force encoder to encoder frame as IDR if bIDR set as true.
+
+
+
+
+
+0 - success; otherwise - failed;
+
+
 
 
 +------+------+---------------------------------------------------------------------------------+
@@ -129,6 +177,14 @@ Set option for encoder, detail option type, please refer to enumurate
 ENCODER_OPTION.
 
 
+
+
+
+CM_RETURN: 0 - success; otherwise - failed;
+
+
+
+
 +-----------+----------------------+-------------------------------------------------------------------------------+
 |Name       |Type                  |Descritpion                                                                    |
 +-----------+----------------------+-------------------------------------------------------------------------------+
@@ -146,6 +202,14 @@ GetOption
 
 Set option for encoder, detail option type, please refer to enumurate
 ENCODER_OPTION.
+
+
+
+
+
+CM_RETURN: 0 - success; otherwise - failed;
+
+
 
 
 +-----------+----------------------+-------------------------------------------------------------------------------+

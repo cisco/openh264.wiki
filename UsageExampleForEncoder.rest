@@ -8,7 +8,7 @@ This page is about the example of encoder usage
 Encoder Usage Example-1
 ============================
 
- Encoder usage example1 1 
+ Encoder usage example 1 
 ====================
 
 
@@ -89,7 +89,7 @@ Step5:teardown encoder
 Encoder Usage Example-2
 ============================
 
- Encoder usage example1 2 
+ Encoder usage example 2 
 ====================
 
 

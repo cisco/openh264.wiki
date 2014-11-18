@@ -20,6 +20,14 @@ Initialize
 Initilaize decoder.
 
 
+
+
+
+0 - success; otherwise - failed;
+
+
+
+
 +--------+----------------------------+-----------------------+
 |Name    |Type                        |Descritpion            |
 +--------+----------------------------+-----------------------+
@@ -42,6 +50,14 @@ DecodeFrame
 --------------------
 
 Decode one frame.
+
+
+
+
+
+0 - success; otherwise -failed;
+
+
 
 
 +---------+-----------------------+--------------------------------------+
@@ -77,6 +93,14 @@ multi-slice cases, only when the whole picture is completely reconstructed, this
 variable would be set equal to 1.)
 
 
+
+
+
+0 - success; otherwise -failed;
+
+
+
+
 +----------+-----------------------+--------------------------------------------------+
 |Name      |Type                   |Descritpion                                       |
 +----------+-----------------------+--------------------------------------------------+
@@ -102,6 +126,14 @@ This function parse input bitstream only, and rewrite possible SVC syntax to AVC
 syntax.
 
 
+
+
+
+0 - success; otherwise -failed;
+
+
+
+
 +----------+-----------------------+-------------------------------+
 |Name      |Type                   |Descritpion                    |
 +----------+-----------------------+-------------------------------+
@@ -122,6 +154,14 @@ DecodeFrameEx
 
 This API does not work for now!! This is for future use to support non-I420
 color format output.
+
+
+
+
+
+to do ...
+
+
 
 
 +--------------+-----------------------+--------------------------------------+
@@ -161,6 +201,14 @@ Set option for decoder, detail option type, please refer to enumurate
 DECODER_OPTION.
 
 
+
+
+
+CM_RETURN: 0 - success; otherwise - failed;
+
+
+
+
 +-----------+----------------------+--------------------------------------------------------------------+
 |Name       |Type                  |Descritpion                                                         |
 +-----------+----------------------+--------------------------------------------------------------------+
@@ -177,6 +225,14 @@ GetOption
 
 Get option for decoder, detail option type, please refer to enumurate
 DECODER_OPTION.
+
+
+
+
+
+CM_RETURN: 0 - success; otherwise - failed;
+
+
 
 
 +-----------+----------------------+--------------------------------------------------------------------+
