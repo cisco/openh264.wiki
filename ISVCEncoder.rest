@@ -158,13 +158,13 @@ ENCODER_OPTION.
 |           |                      |                                                                               |
 +-----------+----------------------+-------------------------------------------------------------------------------+
 
-.. _`SEncParamExt`: TypesAndStructures.#sencparamext
+.. _`SEncParamExt`: TypesAndStructures#sencparamext
 
-.. _`ENCODER_OPTION`: TypesAndStructures.#encoder_option
+.. _`ENCODER_OPTION`: TypesAndStructures#encoder_option
 
-.. _`SSourcePicture`: TypesAndStructures.#ssourcepicture
+.. _`SSourcePicture`: TypesAndStructures#ssourcepicture
 
-.. _`SEncParamBase`: TypesAndStructures.#sencparambase
+.. _`SEncParamBase`: TypesAndStructures#sencparambase
 
-.. _`SFrameBSInfo`: TypesAndStructures.#sframebsinfo
+.. _`SFrameBSInfo`: TypesAndStructures#sframebsinfo
 

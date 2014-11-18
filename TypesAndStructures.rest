@@ -693,25 +693,25 @@ Encoder usage type.
 |                          |             |                       |
 +--------------------------+-------------+-----------------------+
 
-.. _`ERROR_CON_IDC`: TypesAndStructures.#error_con_idc
+.. _`ERROR_CON_IDC`: TypesAndStructures#error_con_idc
 
-.. _`RC_MODES`: TypesAndStructures.#rc_modes
+.. _`RC_MODES`: TypesAndStructures#rc_modes
 
-.. _`EVideoFormatType`: TypesAndStructures.#evideoformattype
+.. _`EVideoFormatType`: TypesAndStructures#evideoformattype
 
-.. _`codec_def.h`: TypesAndStructures.#codec_def.h
+.. _`codec_def.h`: TypesAndStructures#codec_def.h
 
-.. _`ECOMPLEXITY_MODE`: TypesAndStructures.#ecomplexity_mode
+.. _`ECOMPLEXITY_MODE`: TypesAndStructures#ecomplexity_mode
 
-.. _`SVideoProperty`: TypesAndStructures.#svideoproperty
+.. _`SVideoProperty`: TypesAndStructures#svideoproperty
 
-.. _`EUsageType`: TypesAndStructures.#eusagetype
+.. _`EUsageType`: TypesAndStructures#eusagetype
 
-.. _`SSysMEMBuffer`: TypesAndStructures.#ssysmembuffer
+.. _`SSysMEMBuffer`: TypesAndStructures#ssysmembuffer
 
-.. _`SSpatialLayerConfig`: TypesAndStructures.#sspatiallayerconfig
+.. _`SSpatialLayerConfig`: TypesAndStructures#sspatiallayerconfig
 
-.. _`EVideoFrameType`: TypesAndStructures.#evideoframetype
+.. _`EVideoFrameType`: TypesAndStructures#evideoframetype
 
-.. _`SLayerBSInfo`: TypesAndStructures.#slayerbsinfo
+.. _`SLayerBSInfo`: TypesAndStructures#slayerbsinfo
 

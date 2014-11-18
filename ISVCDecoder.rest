@@ -189,11 +189,11 @@ DECODER_OPTION.
 +-----------+----------------------+--------------------------------------------------------------------+
 
 
-.. _`DecodeFrame2()`: ISVCDecoder.#isvcdecoder
+.. _`DecodeFrame2()`: ISVCDecoder#isvcdecoder
 
-.. _`DECODER_OPTION`: TypesAndStructures.#decoder_option
+.. _`DECODER_OPTION`: TypesAndStructures#decoder_option
 
-.. _`SDecodingParam`: TypesAndStructures.#sdecodingparam
+.. _`SDecodingParam`: TypesAndStructures#sdecodingparam
 
-.. _`SBufferInfo`: TypesAndStructures.#sbufferinfo
+.. _`SBufferInfo`: TypesAndStructures#sbufferinfo
 
