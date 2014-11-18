@@ -8,6 +8,9 @@ This file describes the interface of ISVCEncoder
 Methods(ISVCEncoder)
 ============================
 
+ ISVCEncoder 
+====================
+
 
 .. _ref-1ad68cd7269a23e2af216b60eb15ec9562:
 
@@ -155,13 +158,13 @@ ENCODER_OPTION.
 |           |                      |                                                                               |
 +-----------+----------------------+-------------------------------------------------------------------------------+
 
-.. _`SEncParamExt`: TypesAndStructures.html#sencparamext
+.. _`SEncParamExt`: TypesAndStructures.#sencparamext
 
-.. _`ENCODER_OPTION`: TypesAndStructures.html#ref-1af450b46a3ff3622f890a12fc16b9a5e0
+.. _`ENCODER_OPTION`: TypesAndStructures.#encoder_option
 
-.. _`SSourcePicture`: TypesAndStructures.html#ssourcepicture
+.. _`SSourcePicture`: TypesAndStructures.#ssourcepicture
 
-.. _`SEncParamBase`: TypesAndStructures.html#sencparambase
+.. _`SEncParamBase`: TypesAndStructures.#sencparambase
 
-.. _`SFrameBSInfo`: TypesAndStructures.html#sframebsinfo
+.. _`SFrameBSInfo`: TypesAndStructures.#sframebsinfo
 

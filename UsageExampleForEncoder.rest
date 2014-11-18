@@ -7,82 +7,14 @@ This page is about the example of encoder usage
 
 Encoder Usage Example-1
 ============================
-
-    - An example for using encoder with basic parameter
-
-
-
-Step1:setup encoder
-
-::
-
-  int rv = WelsCreateSVCEncoder (&encoder_);
-  ASSERT_EQ (0, rv);
-  ASSERT_TRUE (encoder_ != NULL);
-
-Step2:initilize with basic parameter
-
-::
-
-  SEncParamBase param;
-  memset (&param, 0, sizeof (SEncParamBase));
-  param.iUsageType = usageType;
-  param.fMaxFrameRate = frameRate;
-  param.iPicWidth = width;
-  param.iPicHeight = height;
-  param.iTargetBitrate = 5000000;
-  param.iInputCsp = videoFormatI420;
-  encoder_->Initialize (&param);
-
-Step3:set option, set option during encoding process
-
-::
-
-  encoder_->SetOption (ENCODER_OPTION_TRACE_LEVEL, &g_LevelSetting);
-
-Step4: encode and store ouput bistream
-
-::
-
-  int frameSize = width * height * 3 / 2;
-  BufferedData buf;
-  buf.SetLength (frameSize);
-  ASSERT_TRUE (buf.Length() == (size_t)frameSize);
-  SFrameBSInfo info;
-  memset (&info, 0, sizeof (SFrameBSInfo));
-  SSourcePicture pic;
-  memset (&pic, 0, sizeof (SsourcePicture));
-  pic.iPicWidth = width;
-  pic.iPicHeight = height;
-  pic.iColorFormat = videoFormatI420;
-  pic.iStride[0] = pic.iPicWidth;
-  pic.iStride[1] = pic.iStride[2] = pic.iPicWidth >> 1;
-  pic.pData[0] = buf.data();
-  pic.pData[1] = pic.pData[0] + width * height;
-  pic.pData[2] = pic.pData[1] + (width * height >> 2);
-  for(int num = 0;num<total_num;num++) {
-     //prepare input data
-     rv = encoder_->EncodeFrame (&pic, &info);
-     ASSERT_TRUE (rv == cmResultSuccess);
-     if (info.eFrameType != videoFrameTypeSkip && cbk != NULL) {
-      //output bitstream
-     }
-  }
-
-Step5:teardown encoder
-
-::
-
-  if (encoder_) {
-      encoder_->Uninitialize();
-      WelsDestroySVCEncoder (encoder_);
-  }
-
-
-
+<doxyGen2RST page=EncoderUsageExample1> Encoder usage example1 1 </doxygen2rst>
 
 Encoder Usage Example-2
 ============================
+
+ Encoder usage example1 2 
+====================
+
 
     - An example for using the encoder with extension parameter.
     - The same operation on Step 1,3,4,5 with Example-1
@@ -121,6 +53,7 @@ Step 2:initialize with extension parameter
   }
   param.iTargetBitrate *= param.iSpatialLayerNum;
   encoder_->InitializeExt (&param);
+
 
 
 

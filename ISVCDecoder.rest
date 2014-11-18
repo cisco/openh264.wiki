@@ -8,6 +8,10 @@ This file describes the interface of ISVCDecoder
 Methods(ISVCDecoder)
 ============================
 
+ ISVCDecoder 
+====================
+
+
 .. _ref-1a1ead64fe20c9247468fbe96311225202:
 
 Initialize
@@ -184,11 +188,12 @@ DECODER_OPTION.
 |           |                      |                                                                    |
 +-----------+----------------------+--------------------------------------------------------------------+
 
-.. _`DecodeFrame2()`: ISVCDecoder.html#ref-1a8a2809ee3b6df4aeae60a5e5bb48f240
 
-.. _`DECODER_OPTION`: TypesAndStructures.html#ref-1a218da3bf15cd95680f87cbec575da3b8
+.. _`DecodeFrame2()`: ISVCDecoder.#isvcdecoder
 
-.. _`SDecodingParam`: TypesAndStructures.html#sdecodingparam
+.. _`DECODER_OPTION`: TypesAndStructures.#decoder_option
 
-.. _`SBufferInfo`: TypesAndStructures.html#sbufferinfo
+.. _`SDecodingParam`: TypesAndStructures.#sdecodingparam
+
+.. _`SBufferInfo`: TypesAndStructures.#sbufferinfo
 

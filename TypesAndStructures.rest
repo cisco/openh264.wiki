@@ -421,25 +421,297 @@ Frame bit stream info.
 |uiTimeStamp        |long long              |                                                                                 |
 +-------------------+-----------------------+---------------------------------------------------------------------------------+
 
-.. _`ERROR_CON_IDC`: TypesAndStructures.html#ref-1a7dc5fa1902e01e93c469fbdcdb9332d3
+.. _ref-1aec2d11bf22aacc307a6a6974583f4203:
 
-.. _`RC_MODES`: TypesAndStructures.html#ref-1a45eaf4f2bde5d69431ce00156cb8647e
+EVideoFormatType
+====================
 
-.. _`EVideoFormatType`: TypesAndStructures.html#ref-1aec2d11bf22aacc307a6a6974583f4203
 
-.. _`codec_def.h`: TypesAndStructures.html#codec_def.h
+Enumerate the type of video format.
 
-.. _`ECOMPLEXITY_MODE`: TypesAndStructures.html#ref-1ad64694bd441a7c895f345572c213b743
++---------------------+--------------+----------------------------------------+
+|Name                 |Initializer   |Descritpion                             |
++---------------------+--------------+----------------------------------------+
+|videoFormatRGB       |= 1           |rgb color formats                       |
+|                     |              |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatRGBA      |= 2           |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatRGB555    |= 3           |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatRGB565    |= 4           |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatBGR       |= 5           |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatBGRA      |= 6           |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatABGR      |= 7           |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatARGB      |= 8           |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatYUY2      |= 20          |yuv color formats                       |
+|                     |              |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatYVYU      |= 21          |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatUYVY      |= 22          |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatI420      |= 23          |the same as IYUV                        |
+|                     |              |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatYV12      |= 24          |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatInternal  |= 25          |only used in SVC decoder testbed        |
+|                     |              |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatNV12      |= 26          |new format for output by DXVA decoding  |
+|                     |              |                                        |
++---------------------+--------------+----------------------------------------+
+|videoFormatVFlip     |= 0x80000000  |                                        |
++---------------------+--------------+----------------------------------------+
 
-.. _`SVideoProperty`: TypesAndStructures.html#svideoproperty
+.. _ref-1a45eaf4f2bde5d69431ce00156cb8647e:
 
-.. _`EUsageType`: TypesAndStructures.html#ref-1a7581ff2bed9b41628f79b2c0b5d4abd0
+RC_MODES
+====================
 
-.. _`SSysMEMBuffer`: TypesAndStructures.html#ssysmembuffer
 
-.. _`SSpatialLayerConfig`: TypesAndStructures.html#sspatiallayerconfig
+Enumerate the type of rate control mode.
 
-.. _`EVideoFrameType`: TypesAndStructures.html#ref-1a693ead735315e5e0b1febbd0cddc7df4
++---------------------+-------------+----------------------------------------------------------------------+
+|Name                 |Initializer  |Descritpion                                                           |
++---------------------+-------------+----------------------------------------------------------------------+
+|RC_QUALITY_MODE      |= 0          |quality mode                                                          |
+|                     |             |                                                                      |
++---------------------+-------------+----------------------------------------------------------------------+
+|RC_BITRATE_MODE      |= 1          |bitrate mode                                                          |
+|                     |             |                                                                      |
++---------------------+-------------+----------------------------------------------------------------------+
+|RC_BUFFERBASED_MODE  |= 2          |no bitrate control,only using buffer status,adjust the video quality  |
+|                     |             |                                                                      |
++---------------------+-------------+----------------------------------------------------------------------+
+|RC_OFF_MODE          |= -1         |rate control off mode                                                 |
+|                     |             |                                                                      |
++---------------------+-------------+----------------------------------------------------------------------+
 
-.. _`SLayerBSInfo`: TypesAndStructures.html#slayerbsinfo
+SSysMEMBuffer
+====================
+
+Structure for decoder memery.
+
+
++---------+------+-----------------------------------+
+|Name     |Type  |Descritpion                        |
++---------+------+-----------------------------------+
+|iWidth   |int   |width of decoded pic for display   |
+|         |      |                                   |
++---------+------+-----------------------------------+
+|iHeight  |int   |height of decoded pic for display  |
+|         |      |                                   |
++---------+------+-----------------------------------+
+|iFormat  |int   |type is "EVideoFormatType"         |
+|         |      |                                   |
++---------+------+-----------------------------------+
+|iStride  |int   |stride of 2 component              |
+|         |      |                                   |
++---------+------+-----------------------------------+
+
+.. _ref-1a7dc5fa1902e01e93c469fbdcdb9332d3:
+
+ERROR_CON_IDC
+====================
+
+
+Enumerate the type of error concealment methods.
+
++--------------------------------------------------+-------------+-------------+
+|Name                                              |Initializer  |Descritpion  |
++--------------------------------------------------+-------------+-------------+
+|ERROR_CON_DISABLE                                 |= 0          |             |
++--------------------------------------------------+-------------+-------------+
+|ERROR_CON_FRAME_COPY                              |             |             |
++--------------------------------------------------+-------------+-------------+
+|ERROR_CON_SLICE_COPY                              |             |             |
++--------------------------------------------------+-------------+-------------+
+|ERROR_CON_FRAME_COPY_CROSS_IDR                    |             |             |
++--------------------------------------------------+-------------+-------------+
+|ERROR_CON_SLICE_COPY_CROSS_IDR                    |             |             |
++--------------------------------------------------+-------------+-------------+
+|ERROR_CON_SLICE_COPY_CROSS_IDR_FREEZE_RES_CHANGE  |             |             |
++--------------------------------------------------+-------------+-------------+
+
+codec_def.h
+====================
+
+
+.. _ref-1ad64694bd441a7c895f345572c213b743:
+
+ECOMPLEXITY_MODE
+====================
+
+
+Enumulate the complexity mode.
+
++-------------------+-------------+------------------------------------------------+
+|Name               |Initializer  |Descritpion                                     |
++-------------------+-------------+------------------------------------------------+
+|LOW_COMPLEXITY     |             |the lowest compleixty,the fastest speed,        |
+|                   |             |                                                |
++-------------------+-------------+------------------------------------------------+
+|MEDIUM_COMPLEXITY  |             |medium complexity, medium speed,medium quality  |
+|                   |             |                                                |
++-------------------+-------------+------------------------------------------------+
+|HIGH_COMPLEXITY    |             |high complexity, lowest speed, high quality     |
+|                   |             |                                                |
++-------------------+-------------+------------------------------------------------+
+
+SVideoProperty
+====================
+
+Define a new struct to show the property of video bitstream.
+
+
++--------------+----------------------------+-----------------------------+
+|Name          |Type                        |Descritpion                  |
++--------------+----------------------------+-----------------------------+
+|size          |unsigned int                |size of the struct           |
+|              |                            |                             |
++--------------+----------------------------+-----------------------------+
+|eVideoBsType  | `VIDEO_BITSTREAM_TYPE`_    |video stream type (AVC/SVC)  |
+|              |                            |                             |
++--------------+----------------------------+-----------------------------+
+
+SLayerBSInfo
+====================
+
+Bitstream inforamtion of a layer being encoded.
+
+
++------------------+-----------------+--------------------------------------------------+
+|Name              |Type             |Descritpion                                       |
++------------------+-----------------+--------------------------------------------------+
+|uiTemporalId      |unsigned char    |                                                  |
++------------------+-----------------+--------------------------------------------------+
+|uiSpatialId       |unsigned char    |                                                  |
++------------------+-----------------+--------------------------------------------------+
+|uiQualityId       |unsigned char    |                                                  |
++------------------+-----------------+--------------------------------------------------+
+|uiLayerType       |unsigned char    |                                                  |
++------------------+-----------------+--------------------------------------------------+
+|iNalCount         |int              |count number of NAL coded already                 |
+|                  |                 |                                                  |
++------------------+-----------------+--------------------------------------------------+
+|pNalLengthInByte  |int *            |length of NAL size in byte from 0 to iNalCount-1  |
+|                  |                 |                                                  |
++------------------+-----------------+--------------------------------------------------+
+|pBsBuf            |unsigned char *  |buffer of bitstream contained                     |
+|                  |                 |                                                  |
++------------------+-----------------+--------------------------------------------------+
+
+.. _ref-1a693ead735315e5e0b1febbd0cddc7df4:
+
+EVideoFrameType
+====================
+
+
+Enumerate video frame type.
+
++-----------------------+-------------+------------------------------------------------------------+
+|Name                   |Initializer  |Descritpion                                                 |
++-----------------------+-------------+------------------------------------------------------------+
+|videoFrameTypeInvalid  |             |encoder not ready or parameters are invalidate              |
+|                       |             |                                                            |
++-----------------------+-------------+------------------------------------------------------------+
+|videoFrameTypeIDR      |             |IDR frame in H.264.                                         |
+|                       |             |                                                            |
++-----------------------+-------------+------------------------------------------------------------+
+|videoFrameTypeI        |             |I frame type.                                               |
+|                       |             |                                                            |
++-----------------------+-------------+------------------------------------------------------------+
+|videoFrameTypeP        |             |P frame type.                                               |
+|                       |             |                                                            |
++-----------------------+-------------+------------------------------------------------------------+
+|videoFrameTypeSkip     |             |skip the frame based encoder kernel                         |
+|                       |             |                                                            |
++-----------------------+-------------+------------------------------------------------------------+
+|videoFrameTypeIPMixed  |             |a frame where I and P slices are mixing, not supported yet  |
+|                       |             |                                                            |
++-----------------------+-------------+------------------------------------------------------------+
+
+SSpatialLayerConfig
+====================
+
+Structure for spatial layer configuration.
+
+
++--------------------+--------------------+-------------------------------------------------------+
+|Name                |Type                |Descritpion                                            |
++--------------------+--------------------+-------------------------------------------------------+
+|iVideoWidth         |int                 |width of picture in luminance samples of a layer       |
+|                    |                    |                                                       |
++--------------------+--------------------+-------------------------------------------------------+
+|iVideoHeight        |int                 |height of picture in luminance samples of a layer      |
+|                    |                    |                                                       |
++--------------------+--------------------+-------------------------------------------------------+
+|fFrameRate          |float               |frame rate specified for a layer                       |
+|                    |                    |                                                       |
++--------------------+--------------------+-------------------------------------------------------+
+|iSpatialBitrate     |int                 |target bitrate for a spatial layer                     |
+|                    |                    |                                                       |
++--------------------+--------------------+-------------------------------------------------------+
+|iMaxSpatialBitrate  |int                 |maximum bitrate for a spatial layer                    |
+|                    |                    |                                                       |
++--------------------+--------------------+-------------------------------------------------------+
+|uiProfileIdc        | `EProfileIdc`_     |value of profile IDC (PRO_UNKNOWN for auto-detection)  |
+|                    |                    |                                                       |
++--------------------+--------------------+-------------------------------------------------------+
+|uiLevelIdc          | `ELevelIdc`_       |value of profile IDC (0 for auto-detection)            |
+|                    |                    |                                                       |
++--------------------+--------------------+-------------------------------------------------------+
+|iDLayerQp           |int                 |value of level IDC (0 for auto-detection)              |
+|                    |                    |                                                       |
++--------------------+--------------------+-------------------------------------------------------+
+|sSliceCfg           | `SSliceConfig`_    |slice configuration for a layer                        |
+|                    |                    |                                                       |
++--------------------+--------------------+-------------------------------------------------------+
+
+.. _ref-1a7581ff2bed9b41628f79b2c0b5d4abd0:
+
+EUsageType
+====================
+
+
+Encoder usage type.
+
++--------------------------+-------------+-----------------------+
+|Name                      |Initializer  |Descritpion            |
++--------------------------+-------------+-----------------------+
+|CAMERA_VIDEO_REAL_TIME    |             |camera video signal    |
+|                          |             |                       |
++--------------------------+-------------+-----------------------+
+|SCREEN_CONTENT_REAL_TIME  |             |screen content signal  |
+|                          |             |                       |
++--------------------------+-------------+-----------------------+
+
+.. _`ERROR_CON_IDC`: TypesAndStructures.#error_con_idc
+
+.. _`RC_MODES`: TypesAndStructures.#rc_modes
+
+.. _`EVideoFormatType`: TypesAndStructures.#evideoformattype
+
+.. _`codec_def.h`: TypesAndStructures.#codec_def.h
+
+.. _`ECOMPLEXITY_MODE`: TypesAndStructures.#ecomplexity_mode
+
+.. _`SVideoProperty`: TypesAndStructures.#svideoproperty
+
+.. _`EUsageType`: TypesAndStructures.#eusagetype
+
+.. _`SSysMEMBuffer`: TypesAndStructures.#ssysmembuffer
+
+.. _`SSpatialLayerConfig`: TypesAndStructures.#sspatiallayerconfig
+
+.. _`EVideoFrameType`: TypesAndStructures.#evideoframetype
+
+.. _`SLayerBSInfo`: TypesAndStructures.#slayerbsinfo
 
