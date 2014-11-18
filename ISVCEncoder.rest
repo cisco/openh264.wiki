@@ -23,8 +23,9 @@ Initialize the encoder.
 
 
 
-CM_RETURN: 0 - success; otherwise - failed;
-
+    | Return:
+    | CM_RETURN: 0 - success; otherwise - failed;
+    | 
 
 
 
@@ -46,8 +47,9 @@ Initilaize encoder by using extension parameters.
 
 
 
-CM_RETURN: 0 - success; otherwise - failed;
-
+    | Return:
+    | CM_RETURN: 0 - success; otherwise - failed;
+    | 
 
 
 
@@ -71,8 +73,9 @@ can change part of parameters you want to.
 
 
 
-CM_RETURN: 0 - success; otherwise - failed;
-
+    | Return:
+    | CM_RETURN: 0 - success; otherwise - failed;
+    | 
 
 
 
@@ -103,8 +106,9 @@ Encode one frame.
 
 
 
-0 - success; otherwise -failed;
-
+    | Return:
+    | 0 - success; otherwise -failed;
+    | 
 
 
 
@@ -132,8 +136,9 @@ Encode the parameters from output bit stream.
 
 
 
-0 - success; otherwise - failed;
-
+    | Return:
+    | 0 - success; otherwise - failed;
+    | 
 
 
 
@@ -155,8 +160,9 @@ Force encoder to encoder frame as IDR if bIDR set as true.
 
 
 
-0 - success; otherwise - failed;
-
+    | Return:
+    | 0 - success; otherwise - failed;
+    | 
 
 
 
@@ -180,8 +186,9 @@ ENCODER_OPTION.
 
 
 
-CM_RETURN: 0 - success; otherwise - failed;
-
+    | Return:
+    | CM_RETURN: 0 - success; otherwise - failed;
+    | 
 
 
 
@@ -207,8 +214,9 @@ ENCODER_OPTION.
 
 
 
-CM_RETURN: 0 - success; otherwise - failed;
-
+    | Return:
+    | CM_RETURN: 0 - success; otherwise - failed;
+    | 
 
 
 
