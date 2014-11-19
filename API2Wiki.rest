@@ -49,7 +49,7 @@ Step 2: Generate xml files by Doxygen
 - And Doxygen will generate xml files under ./openh264/docs/doxygen/_doxygen/xml.
 - All those xml files will be used in step 3 by python script.
     
-Step 3: generate wiki pages based on xml files
+Step 3: Generate wiki pages based on xml files
 ----------------------------------------------
 - Run below command:
   ::
