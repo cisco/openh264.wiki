@@ -35,7 +35,6 @@ Step2:initilize with basic parameter
   param.iPicWidth = width;
   param.iPicHeight = height;
   param.iTargetBitrate = 5000000;
-  param.iInputCsp = videoFormatI420;
   encoder_->Initialize (&param);
 
 Step3:set option, set option during encoding process
@@ -43,6 +42,8 @@ Step3:set option, set option during encoding process
 ::
 
   encoder_->SetOption (ENCODER_OPTION_TRACE_LEVEL, &g_LevelSetting);
+  int videoFormat = videoFormatI420;
+  encoder_->SetOption (ENCODER_OPTION_DATAFORMAT, &videoFormat);
 
 Step4: encode and store ouput bistream
 
@@ -109,7 +110,6 @@ Step 2:initialize with extension parameter
   param.iPicWidth = width;
   param.iPicHeight = height;
   param.iTargetBitrate = 5000000;
-  param.iInputCsp = videoFormatI420;
   param.bEnableDenoise = denoise;
   param.iSpatialLayerNum = layers;
   //SM_DYN_SLICE don't support multi-thread now
@@ -130,6 +130,8 @@ Step 2:initialize with extension parameter
   }
   param.iTargetBitrate *= param.iSpatialLayerNum;
   encoder_->InitializeExt (&param);
+  int videoFormat = videoFormatI420;
+  encoder_->SetOption (ENCODER_OPTION_DATAFORMAT, &videoFormat);
 
 
 

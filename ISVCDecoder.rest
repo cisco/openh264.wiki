@@ -147,7 +147,7 @@ syntax.
 |iSrcLen   |const int              |the length of h264 stream      |
 |          |                       |                               |
 +----------+-----------------------+-------------------------------+
-|pDstInfo  |SParserBsInfo *        |bit stream info                |
+|pDstInfo  | `SParserBsInfo`_  *   |bit stream info                |
 |          |                       |                               |
 +----------+-----------------------+-------------------------------+
 
@@ -337,6 +337,8 @@ Destroy decoder.
 .. _`ISVCDecoder`: ISVCDecoder#classisvcdecoder
 
 .. _`SDecoderCapability`: TypesAndStructures#sdecodercapability
+
+.. _`SParserBsInfo`: TypesAndStructures#sparserbsinfo
 
 .. _`SBufferInfo`: TypesAndStructures#sbufferinfo
 
