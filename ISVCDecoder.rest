@@ -84,6 +84,43 @@ Decode one frame.
 |         |                       |                                      |
 +---------+-----------------------+--------------------------------------+
 
+.. _ref-1a75c7dbd7c61ba637ad264123faf3432f:
+
+DecodeFrameNoDelay
+--------------------
+
+For slice level `DecodeFrameNoDelay()`_ (4 parameters input), whatever the function return value is, the output data of
+I420 format will only be available when pDstInfo->iBufferStatus == 1,. This
+function will parse and reconstruct the input frame immediately if it is
+complete It is recommended as the main decoding function for H.264/AVC format
+input.
+
+
+
+
+
+    | Return:
+    | 0 - success; otherwise -failed;
+    | 
+
+
+
++----------+-----------------------+--------------------------------------------------+
+|Name      |Type                   |Descritpion                                       |
++----------+-----------------------+--------------------------------------------------+
+|pSrc      |const unsigned char *  |the h264 stream to be decoded                     |
+|          |                       |                                                  |
++----------+-----------------------+--------------------------------------------------+
+|iSrcLen   |const int              |the length of h264 stream                         |
+|          |                       |                                                  |
++----------+-----------------------+--------------------------------------------------+
+|ppDst     |unsigned char **       |buffer pointer of decoded data (YUV)              |
+|          |                       |                                                  |
++----------+-----------------------+--------------------------------------------------+
+|pDstInfo  | `SBufferInfo`_  *     |information provided to API(width, height, etc.)  |
+|          |                       |                                                  |
++----------+-----------------------+--------------------------------------------------+
+
 .. _ref-1a8a2809ee3b6df4aeae60a5e5bb48f240:
 
 DecodeFrame2
@@ -333,6 +370,8 @@ Destroy decoder.
 +----------+--------------------+-------------+
 
 .. _`DecodeFrame2()`: ISVCDecoder#classisvcdecoder
+
+.. _`DecodeFrameNoDelay()`: ISVCDecoder#classisvcdecoder
 
 .. _`ISVCDecoder`: ISVCDecoder#classisvcdecoder
 
