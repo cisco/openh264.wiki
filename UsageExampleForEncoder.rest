@@ -25,7 +25,8 @@ Step1:setup encoder
   ASSERT_TRUE (encoder_ != NULL);
 
 Step2:initilize with basic parameter
-note: definition of SEncParamBase can be found: https://github.com/cisco/openh264/blob/master/codec/api/svc/codec_app_def.h#L517
+
+(note: definition of SEncParamBase can be found: https://github.com/cisco/openh264/blob/master/codec/api/svc/codec_app_def.h#L517 )
 
 ::
 
