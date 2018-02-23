@@ -42,10 +42,16 @@ Step2:initilize with basic parameter
 Step3:set option, set option during encoding process
 
 ::
-
+  //changing logging granularity
   encoder_->SetOption (ENCODER_OPTION_TRACE_LEVEL, &g_LevelSetting);
+
   int videoFormat = videoFormatI420;
   encoder_->SetOption (ENCODER_OPTION_DATAFORMAT, &videoFormat);
+  
+  //changing encoding param
+  SEncParamBase param;
+  //fill in instant param content
+  encoder_->SetOption (ENCODER_OPTION_SVC_ENCODE_PARAM_BASE, &param);
 
 Step4: encode and store ouput bistream
 
