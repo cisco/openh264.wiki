@@ -16,7 +16,7 @@ Encoder Usage Example-1
 
 
 
-Step1:setup encoder
+**Step1: setup encoder**
 
 ::
 
@@ -24,7 +24,7 @@ Step1:setup encoder
   ASSERT_EQ (0, rv);
   ASSERT_TRUE (encoder_ != NULL);
 
-Step2:initilize with basic parameter
+**Step2: initialize with basic parameter**
 
 (note: definition of SEncParamBase can be found: https://github.com/cisco/openh264/blob/master/codec/api/svc/codec_app_def.h#L517 )
 
@@ -39,7 +39,7 @@ Step2:initilize with basic parameter
   param.iTargetBitrate = 5000000;
   encoder_->Initialize (&param);
 
-Step3:set option, set option during encoding process
+**Step3:set option, set option during encoding process**
 
 ::
   //changing logging granularity
@@ -53,7 +53,7 @@ Step3:set option, set option during encoding process
   //fill in instant param content
   encoder_->SetOption (ENCODER_OPTION_SVC_ENCODE_PARAM_BASE, &param);
 
-Step4: encode and store ouput bistream
+**Step4: encode and store output bistream**
 
 ::
 
@@ -82,7 +82,7 @@ Step4: encode and store ouput bistream
      }
   }
 
-Step5:teardown encoder
+**Step5:teardown encoder**
 
 ::
 
@@ -107,7 +107,10 @@ Encoder Usage Example-2
 
 
 
-Step 2:initialize with extension parameter
+**Step 2:initialize with SEncParamExt**
+
+Note: for more details on available sliceMode and their usage, refer to
+https://github.com/cisco/openh264/blob/master/codec/api/svc/codec_app_def.h#L335
 
 ::
 
