@@ -120,8 +120,8 @@ Step 2:initialize with extension parameter
   param.iTargetBitrate = 5000000;
   param.bEnableDenoise = denoise;
   param.iSpatialLayerNum = layers;
-  //SM_DYN_SLICE don't support multi-thread now
-  if (sliceMode != SM_SINGLE_SLICE && sliceMode != SM_DYN_SLICE)
+  //SM_SIZELIMITED_SLICE with multi-thread is still under testing
+  if (sliceMode != SM_SINGLE_SLICE && sliceMode != SM_SIZELIMITED_SLICE)
       param.iMultipleThreadIdc = 2;
   
   for (int i = 0; i < param.iSpatialLayerNum; i++) {
@@ -131,7 +131,7 @@ Step 2:initialize with extension parameter
       param.sSpatialLayers[i].iSpatialBitrate = param.iTargetBitrate;
   
       param.sSpatialLayers[i].sSliceCfg.uiSliceMode = sliceMode;
-      if (sliceMode == SM_DYN_SLICE) {
+      if (sliceMode == SM_SIZELIMITED_SLICE) {
           param.sSpatialLayers[i].sSliceCfg.sSliceArgument.uiSliceSizeConstraint = 600;
           param.uiMaxNalSize = 1500;
       }
