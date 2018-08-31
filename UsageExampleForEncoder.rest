@@ -42,6 +42,7 @@ Encoder Usage Example-1
 **Step3:set option, set option during encoding process**
 
 ::
+
   //changing logging granularity
   encoder_->SetOption (ENCODER_OPTION_TRACE_LEVEL, &g_LevelSetting);
 
