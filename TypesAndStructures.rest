@@ -707,7 +707,7 @@ Define a new struct to show the property of video bitstream.
 SLayerBSInfo
 ====================
 
-Bitstream inforamtion of a layer being encoded.
+Bitstream information of a layer being encoded.
 
 
 +------------------+-----------------+--------------------------------------------------+
